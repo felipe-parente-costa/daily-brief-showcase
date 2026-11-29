@@ -1,28 +1,28 @@
 {
- "gerado_em": "2026-11-28T16:03:10-03:00",
+ "gerado_em": "2026-11-29T07:26:42-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
-  "edicoes": 95,
-  "itens_curados": 1072,
+  "edicoes": 96,
+  "itens_curados": 1083,
   "feeds": 16,
   "indicadores": 13,
   "janela_horas": 30,
   "leitores": 20,
-  "sequencia": 95
+  "sequencia": 96
  },
  "hoje": {
-  "data": "2026-11-28",
+  "data": "2026-11-29",
   "entregue": true,
   "aviso_de_falha": false,
   "destinatarios": 20,
-  "hora": "07:27",
+  "hora": "07:26",
   "curado_por": "gemini"
  },
  "ultima_edicao": {
-  "data": "2026-11-28",
-  "numero": 95,
-  "assunto": "Daily Brief - 28/11 - Trabuco na Fazenda e rali dos juros",
-  "abertura": "A indicação de Luiz Carlos Trabuco para o Ministério da Fazenda em 2027 trouxe forte alívio aos mercados brasileiros, com queda expressiva nos juros futuros. No cenário internacional, a maior falência bancária nos EUA em mais de dois anos e gargalos orçamentários na Europa e no Oriente Médio marcam o dia.",
+  "data": "2026-11-29",
+  "numero": 96,
+  "assunto": "Daily Brief - 29/11 - Transição na Fazenda e eleições na Espanha",
+  "abertura": "A transição no Ministério da Fazenda avança com o primeiro encontro entre Luiz Carlos Trabuco e Dario Durigan agendado para terça-feira. No cenário internacional, o mercado acompanha as eleições gerais na Espanha e o movimento da Eli Lilly, que investe **US$ 34 bilhões** em aquisições para diversificar além dos remédios para obesidade.",
   "itens": 11,
   "secoes": [
    {
@@ -31,18 +31,18 @@
    },
    {
     "titulo": "Global",
-    "itens": 3
+    "itens": 2
    },
    {
     "titulo": "Mundo",
-    "itens": 3
+    "itens": 2
    },
    {
     "titulo": "Tech e Cripto",
-    "itens": 1
+    "itens": 3
    }
   ],
-  "newsletters": 1
+  "newsletters": 2
  },
  "mercado": [
   {
@@ -84,8 +84,8 @@
   {
    "nome": "Dolar (DXY)",
    "grupo": "global",
-   "valor": "104,01",
-   "variacao_pct": 0.33
+   "valor": "104,03",
+   "variacao_pct": 0.35
   },
   {
    "nome": "Petroleo WTI",
@@ -102,46 +102,40 @@
   {
    "nome": "Bitcoin",
    "grupo": "cripto",
-   "valor": "US$ 59.379",
-   "variacao_pct": -3.6
+   "valor": "US$ 58.417",
+   "variacao_pct": -1.63
   },
   {
    "nome": "Ethereum",
    "grupo": "cripto",
-   "valor": "US$ 1.650,77",
-   "variacao_pct": -4.39
+   "valor": "US$ 1.609,41",
+   "variacao_pct": -2.51
   },
   {
    "nome": "Selic (meta)",
    "grupo": "brasil",
    "valor": "13,75% a.a.",
    "variacao_pct": null
-  },
-  {
-   "nome": "IPCA (mensal)",
-   "grupo": "brasil",
-   "valor": "0,14%",
-   "variacao_pct": null
   }
  ],
  "secoes": {
-  "brasil": 310,
-  "global": 250,
-  "mundo": 218,
-  "tech": 294
+  "brasil": 314,
+  "global": 252,
+  "mundo": 220,
+  "tech": 297
  },
  "fontes": [
   {
    "nome": "G1 Economia",
-   "citacoes": 179
+   "citacoes": 180
   },
   {
    "nome": "TechCrunch",
-   "citacoes": 160
+   "citacoes": 161
   },
   {
    "nome": "Financial Times",
-   "citacoes": 152
+   "citacoes": 154
   },
   {
    "nome": "CNBC",
@@ -149,7 +143,7 @@
   },
   {
    "nome": "CNBC World",
-   "citacoes": 111
+   "citacoes": 112
   },
   {
    "nome": "The Verge",
@@ -157,15 +151,15 @@
   },
   {
    "nome": "BBC World",
-   "citacoes": 102
+   "citacoes": 105
   },
   {
    "nome": "CNBC Top News",
-   "citacoes": 100
+   "citacoes": 101
   },
   {
    "nome": "InfoMoney",
-   "citacoes": 96
+   "citacoes": 98
   },
   {
    "nome": "WSJ Markets",
@@ -195,7 +189,7 @@
   },
   {
    "nome": "Apollo Global Management",
-   "edicoes": 32
+   "edicoes": 33
   },
   {
    "nome": "Apollo",
@@ -211,7 +205,7 @@
   },
   {
    "nome": "Boston Consulting Group",
-   "edicoes": 13
+   "edicoes": 14
   },
   {
    "nome": "Bain & Company",
@@ -236,6 +230,13 @@
    "secao": "brasil",
    "tipo": "mercado",
    "falhas": 2,
+   "dias": 30
+  },
+  {
+   "nome": "IPCA (mensal)",
+   "secao": "brasil",
+   "tipo": "mercado",
+   "falhas": 1,
    "dias": 30
   },
   {
@@ -319,13 +320,6 @@
    "nome": "G1 Economia",
    "secao": "brasil",
    "tipo": "feed",
-   "falhas": 0,
-   "dias": 30
-  },
-  {
-   "nome": "IPCA (mensal)",
-   "secao": "brasil",
-   "tipo": "mercado",
    "falhas": 0,
    "dias": 30
   },
@@ -1667,6 +1661,19 @@
    "newsletters": 1,
    "destinatarios": 20,
    "curado_por": "gemini"
+  },
+  {
+   "data": "2026-11-29",
+   "itens": 11,
+   "secoes": {
+    "brasil": 4,
+    "global": 2,
+    "mundo": 2,
+    "tech": 3
+   },
+   "newsletters": 2,
+   "destinatarios": 20,
+   "curado_por": "gemini"
   }
  ],
  "edicoes": [
@@ -2239,6 +2246,12 @@
    "assunto": "Daily Brief - 28/11 - Trabuco na Fazenda e rali dos juros",
    "itens": 11,
    "arquivo": "edicoes/2026-11-28.html"
+  },
+  {
+   "data": "2026-11-29",
+   "assunto": "Daily Brief - 29/11 - Transição na Fazenda e eleições na Espanha",
+   "itens": 11,
+   "arquivo": "edicoes/2026-11-29.html"
   }
  ]
 }
