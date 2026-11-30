@@ -1,45 +1,45 @@
 {
- "gerado_em": "2026-11-30T07:28:36-03:00",
+ "gerado_em": "2026-11-30T17:48:32-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
-  "edicoes": 96,
-  "itens_curados": 1083,
+  "edicoes": 97,
+  "itens_curados": 1101,
   "feeds": 16,
   "indicadores": 13,
   "janela_horas": 30,
   "leitores": 20,
-  "sequencia": 96
+  "sequencia": 97
  },
  "hoje": {
   "data": "2026-11-30",
-  "entregue": false,
+  "entregue": true,
   "aviso_de_falha": true,
-  "destinatarios": null,
-  "hora": "07:26",
-  "curado_por": "gemini"
+  "destinatarios": 20,
+  "hora": "17:48",
+  "curado_por": "manual"
  },
  "ultima_edicao": {
-  "data": "2026-11-29",
-  "numero": 96,
-  "assunto": "Daily Brief - 29/11 - Transição na Fazenda e eleições na Espanha",
-  "abertura": "A transição no Ministério da Fazenda avança com o primeiro encontro entre Luiz Carlos Trabuco e Dario Durigan agendado para terça-feira. No cenário internacional, o mercado acompanha as eleições gerais na Espanha e o movimento da Eli Lilly, que investe **US$ 34 bilhões** em aquisições para diversificar além dos remédios para obesidade.",
-  "itens": 11,
+  "data": "2026-11-30",
+  "numero": 97,
+  "assunto": "Daily Brief - 30/11 - Emprego fraco e dívida em alta",
+  "abertura": "Outubro criou só **3.271** vagas formais no Brasil e a dívida bruta chegou a 83,7% do PIB, o retrato que Trabuco encontra na Fazenda. Lá fora, a direita venceu na Espanha e o petróleo americano teve a pior queda mensal desde 2020. Esta edição sai excepcionalmente à noite.",
+  "itens": 18,
   "secoes": [
    {
     "titulo": "Brasil",
-    "itens": 4
+    "itens": 5
    },
    {
     "titulo": "Global",
-    "itens": 2
+    "itens": 5
    },
    {
     "titulo": "Mundo",
-    "itens": 2
+    "itens": 3
    },
    {
     "titulo": "Tech e Cripto",
-    "itens": 3
+    "itens": 5
    }
   ],
   "newsletters": 2
@@ -48,94 +48,88 @@
   {
    "nome": "Ibovespa",
    "grupo": "brasil",
-   "valor": "176.573",
-   "variacao_pct": -0.13
+   "valor": "178.489",
+   "variacao_pct": 1.08
   },
   {
    "nome": "Dolar (USD/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 5,5582",
-   "variacao_pct": -4.53
+   "valor": "R$ 5,5657",
+   "variacao_pct": -1.5
   },
   {
    "nome": "Euro (EUR/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 6,0775",
-   "variacao_pct": -4.77
+   "valor": "R$ 6,0545",
+   "variacao_pct": -2.22
   },
   {
    "nome": "S&P 500",
    "grupo": "global",
-   "valor": "7.297,49",
-   "variacao_pct": 1.6
+   "valor": "7.357,02",
+   "variacao_pct": 0.82
   },
   {
    "nome": "Nasdaq",
    "grupo": "global",
-   "valor": "24.129,50",
-   "variacao_pct": 2.31
+   "valor": "24.486,54",
+   "variacao_pct": 1.48
   },
   {
    "nome": "Treasury 10a",
    "grupo": "global",
-   "valor": "4,936%",
-   "variacao_pct": 1.82
+   "valor": "4,923%",
+   "variacao_pct": -0.26
   },
   {
    "nome": "Dolar (DXY)",
    "grupo": "global",
-   "valor": "104,03",
-   "variacao_pct": 0.35
+   "valor": "104,42",
+   "variacao_pct": 0.4
   },
   {
    "nome": "Petroleo WTI",
    "grupo": "commodity",
-   "valor": "US$ 83,08",
-   "variacao_pct": -0.72
+   "valor": "US$ 82,76",
+   "variacao_pct": -0.39
   },
   {
    "nome": "Ouro",
    "grupo": "commodity",
-   "valor": "US$ 3.668,50",
-   "variacao_pct": 3.75
-  },
-  {
-   "nome": "Bitcoin",
-   "grupo": "cripto",
-   "valor": "US$ 58.417",
-   "variacao_pct": -1.63
-  },
-  {
-   "nome": "Ethereum",
-   "grupo": "cripto",
-   "valor": "US$ 1.609,41",
-   "variacao_pct": -2.51
+   "valor": "US$ 3.654,20",
+   "variacao_pct": 0.4
   },
   {
    "nome": "Selic (meta)",
    "grupo": "brasil",
    "valor": "13,75% a.a.",
    "variacao_pct": null
+  },
+  {
+   "nome": "IPCA (mensal)",
+   "grupo": "brasil",
+   "valor": "0,14%",
+   "variacao_pct": null
   }
  ],
  "secoes": {
-  "brasil": 314,
-  "global": 252,
-  "mundo": 220,
-  "tech": 297
+  "brasil": 319,
+  "global": 257,
+  "mundo": 223,
+  "tech": 302
  },
  "fontes": [
   {
    "nome": "G1 Economia",
-   "citacoes": 180
+   "citacoes": 183
   },
   {
    "nome": "TechCrunch",
-   "citacoes": 161
+   "citacoes": 163
   },
   {
    "nome": "Financial Times",
-   "citacoes": 154
+   "citacoes": 158
   },
   {
    "nome": "CNBC",
@@ -143,27 +137,27 @@
   },
   {
    "nome": "CNBC World",
-   "citacoes": 112
+   "citacoes": 114
   },
   {
    "nome": "The Verge",
    "citacoes": 107
   },
   {
-   "nome": "BBC World",
-   "citacoes": 105
+   "nome": "CNBC Top News",
+   "citacoes": 106
   },
   {
-   "nome": "CNBC Top News",
-   "citacoes": 101
+   "nome": "BBC World",
+   "citacoes": 106
   },
   {
    "nome": "InfoMoney",
-   "citacoes": 98
+   "citacoes": 100
   },
   {
    "nome": "WSJ Markets",
-   "citacoes": 75
+   "citacoes": 77
   },
   {
    "nome": "Brazil Journal",
@@ -179,7 +173,7 @@
   },
   {
    "nome": "MarketWatch",
-   "citacoes": 29
+   "citacoes": 30
   }
  ],
  "newsletters": [
@@ -189,7 +183,7 @@
   },
   {
    "nome": "Apollo Global Management",
-   "edicoes": 33
+   "edicoes": 34
   },
   {
    "nome": "Apollo",
@@ -209,7 +203,7 @@
   },
   {
    "nome": "Bain & Company",
-   "edicoes": 12
+   "edicoes": 13
   },
   {
    "nome": "GaryVee",
@@ -1674,6 +1668,19 @@
    "newsletters": 2,
    "destinatarios": 20,
    "curado_por": "gemini"
+  },
+  {
+   "data": "2026-11-30",
+   "itens": 18,
+   "secoes": {
+    "brasil": 5,
+    "global": 5,
+    "mundo": 3,
+    "tech": 5
+   },
+   "newsletters": 2,
+   "destinatarios": 20,
+   "curado_por": "manual"
   }
  ],
  "edicoes": [
@@ -2252,6 +2259,12 @@
    "assunto": "Daily Brief - 29/11 - Transição na Fazenda e eleições na Espanha",
    "itens": 11,
    "arquivo": "edicoes/2026-11-29.html"
+  },
+  {
+   "data": "2026-11-30",
+   "assunto": "Daily Brief - 30/11 - Emprego fraco e dívida em alta",
+   "itens": 18,
+   "arquivo": "edicoes/2026-11-30.html"
   }
  ]
 }
