@@ -219,6 +219,30 @@ def _extrair_json(texto):
     return json.loads(texto[inicio : fim + 1])
 
 
+class RespostaIlegivel(RuntimeError):
+    """O modelo respondeu, mas o que veio nao e um brief utilizavel."""
+
+
+def _conferir_resposta(texto):
+    """Devolve o texto se ele traz um brief legivel; senao RespostaIlegivel.
+
+    Roda dentro do loop de modelos, e nao depois da cadeia: em 30/11 o ultimo
+    Gemini devolveu JSON quebrado, a leitura so acontecia com a cadeia ja
+    encerrada, e a edicao caiu sem que o provedor reserva fosse tentado.
+    Resposta ilegivel e falha daquele modelo, como qualquer outra.
+    """
+    if not texto or not texto.strip():
+        raise RespostaIlegivel("resposta vazia")
+    try:
+        brief = _extrair_json(texto)
+    except ValueError as erro:  # JSONDecodeError e subclasse de ValueError
+        raise RespostaIlegivel(str(erro)) from erro
+    secoes = brief.get("secoes")
+    if not isinstance(secoes, list) or not secoes:
+        raise RespostaIlegivel("o JSON nao traz nenhuma secao")
+    return texto
+
+
 def _itens_para_o_modelo(itens, teto=TETO_ITENS_POR_SECAO):
     """As `teto` noticias mais recentes de cada secao, na ordem original.
 
@@ -397,12 +421,21 @@ def _chamar_gemini(sistema, material, modelo):
     for indice, candidato in enumerate(cadeia):
         for tentativa in range(TENTATIVAS):
             try:
-                texto = _uma_chamada_gemini(cliente, sistema, material, candidato)
+                texto = _conferir_resposta(
+                    _uma_chamada_gemini(cliente, sistema, material, candidato)
+                )
                 if indice or tentativa:
                     print(f"curadoria: {candidato} respondeu na tentativa {tentativa + 1}")
                 return texto
             except Exception as erro:
                 ultimo = erro
+                if isinstance(erro, RespostaIlegivel):
+                    # Primeiro de todos: a mensagem do json cita linha e coluna,
+                    # e um "column 503" passaria por erro de servidor. Repetir
+                    # vale a pena (a geracao varia) e nao ha o que esperar.
+                    destino = "nova tentativa" if tentativa < TENTATIVAS - 1 else "proximo modelo"
+                    print(f"curadoria: {candidato} devolveu resposta ilegivel ({erro}) - {destino}")
+                    continue
                 if _recusa_por_tamanho(erro):
                     # Antes de _transitorio: a mensagem traz "try again" e seria
                     # tomada por cota, repetindo o mesmo tamanho e pagando cota.
@@ -496,12 +529,21 @@ def _chamar_openai_compat(sistema, material, modelo):
     for indice, candidato in enumerate(lista):
         for tentativa in range(TENTATIVAS):
             try:
-                texto = _uma_chamada_openai_compat(base, chave, sistema, material, candidato)
+                texto = _conferir_resposta(
+                    _uma_chamada_openai_compat(base, chave, sistema, material, candidato)
+                )
                 if indice or tentativa:
                     print(f"curadoria: {candidato} respondeu na tentativa {tentativa + 1}")
                 return texto
             except Exception as erro:
                 ultimo = erro
+                if isinstance(erro, RespostaIlegivel):
+                    # Primeiro de todos: a mensagem do json cita linha e coluna,
+                    # e um "column 503" passaria por erro de servidor. Repetir
+                    # vale a pena (a geracao varia) e nao ha o que esperar.
+                    destino = "nova tentativa" if tentativa < TENTATIVAS - 1 else "proximo modelo"
+                    print(f"curadoria: {candidato} devolveu resposta ilegivel ({erro}) - {destino}")
+                    continue
                 if _recusa_por_tamanho(erro):
                     # Antes de _transitorio: a mensagem traz "try again" e seria
                     # tomada por cota, repetindo o mesmo tamanho e pagando cota.
@@ -639,9 +681,9 @@ def _tentar_provedor(provedor, sistema, material, modelo, pacote, cartas):
               f"{TETO_ITENS_SE_RECUSADO} itens por secao")
         bruto = BACKENDS[provedor](sistema, menor, modelo)
 
-    if not bruto or not bruto.strip():
-        raise RuntimeError("a API devolveu resposta vazia")
-    return bruto
+    # Vale para todo provedor, inclusive a Anthropic, que nao tem loop de
+    # modelos: ilegivel aqui passa a vez para o proximo provedor em curar().
+    return _conferir_resposta(bruto)
 
 
 def curar(pacote, cartas, provedor=PROVEDOR, modelo=None):
