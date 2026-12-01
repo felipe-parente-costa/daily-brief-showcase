@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T21:13:20-03:00",
+ "gerado_em": "2026-12-01T07:31:35-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
   "edicoes": 97,
@@ -11,10 +11,10 @@
   "sequencia": 97
  },
  "hoje": {
-  "data": "2026-11-30",
-  "entregue": true,
+  "data": "2026-12-01",
+  "entregue": false,
   "aviso_de_falha": true,
-  "destinatarios": 20,
+  "destinatarios": null,
   "hora": "17:48",
   "curado_por": "manual"
  },
