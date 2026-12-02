@@ -222,6 +222,27 @@ def _ja_enviado_hoje(hoje):
     return bool(vistos.get(hoje))
 
 
+def _cron_fora_de_hora(agora=None):
+    """True se este e um disparo do cron do GitHub chegando de madrugada.
+
+    O cron do GitHub atrasa sem aviso, e o atraso vem crescendo: 9h em
+    27/11, 13h em 30/11, ~22h em 02/12. Em 02/12 os cinco disparos de 01/12
+    chegaram entre 04:52 e 06:16, e o primeiro curou e mandou o brief de 02/12
+    as 04:57 - cedo demais e sem as newsletters que chegam de manha. Os
+    horarios do yml vao de 07:07 a 08:27, entao qualquer disparo "schedule"
+    antes das 07:00 (TZ do workflow e America/Sao_Paulo) e sobra do dia
+    anterior e deve ser descartado. Disparo manual e o do cron-job.org vem
+    como workflow_dispatch e nunca caem aqui.
+    """
+    if os.environ.get("GITHUB_EVENT_NAME") != "schedule":
+        return False
+    agora = agora or datetime.now()
+    return agora.hour < HORA_MINIMA_CRON
+
+
+HORA_MINIMA_CRON = 7
+
+
 def executar():
     env = _ambiente()
     hoje = date.today().isoformat()
@@ -237,6 +258,13 @@ def executar():
             print(f"limpeza: {apagados} copia(s) de amigos movida(s) da caixa Enviados para a lixeira")
     except Exception as erro:
         print(f"limpeza de enviados falhou ({erro}) - seguindo sem ela")
+
+    if _cron_fora_de_hora():
+        print(
+            f"disparo do cron do GitHub as {datetime.now():%H:%M}, antes das "
+            f"{HORA_MINIMA_CRON:02d}:00 - sobra atrasada do dia anterior, ignorado"
+        )
+        return 0
 
     if _ja_enviado_hoje(hoje):
         print(f"brief de {hoje} ja foi enviado - nada a fazer (segundo disparo do dia)")
