@@ -1,115 +1,115 @@
 {
- "gerado_em": "2026-12-03T11:31:31-03:00",
+ "gerado_em": "2026-12-03T12:44:54-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
-  "edicoes": 99,
-  "itens_curados": 1128,
+  "edicoes": 100,
+  "itens_curados": 1147,
   "feeds": 16,
   "indicadores": 13,
   "janela_horas": 30,
   "leitores": 20,
-  "sequencia": 99
+  "sequencia": 100
  },
  "hoje": {
   "data": "2026-12-03",
-  "entregue": false,
+  "entregue": true,
   "aviso_de_falha": true,
-  "destinatarios": null,
-  "hora": "04:56",
-  "curado_por": "gemini"
+  "destinatarios": 20,
+  "hora": "12:44",
+  "curado_por": "manual"
  },
  "ultima_edicao": {
-  "data": "2026-12-02",
-  "numero": 99,
-  "assunto": "Daily Brief - 02/12 - Morte de Buffett e escrutínio da Nvidia",
-  "abertura": "A terça-feira foi marcada pela morte do lendário investidor Warren Buffett, detentor de uma fortuna de **US$ 157,5 bilhões**, e por novas pressões do Congresso americano sobre a Nvidia. No Brasil, o futuro ministro da Fazenda fez seu primeiro discurso público acenando ao mercado financeiro.",
-  "itens": 9,
+  "data": "2026-12-03",
+  "numero": 100,
+  "assunto": "Daily Brief - 03/12 - Alerta de criptografia derruba o bitcoin",
+  "abertura": "Um alerta da NSA, endossado pelas maiores empresas de tecnologia dos EUA, sobre o risco que descobertas de IA representam para a criptografia atual derrubou o bitcoin à mínima em mais de dois anos e empurrou dinheiro para o ouro. No Brasil, a indústria encolheu pelo terceiro mês e o mercado espera o pacote fiscal, com o dólar acima de **R$ 5,60**.",
+  "itens": 19,
   "secoes": [
    {
     "titulo": "Brasil",
-    "itens": 2
+    "itens": 5
    },
    {
     "titulo": "Global",
-    "itens": 2
+    "itens": 5
    },
    {
     "titulo": "Mundo",
-    "itens": 2
+    "itens": 4
    },
    {
     "titulo": "Tech e Cripto",
-    "itens": 3
+    "itens": 5
    }
   ],
-  "newsletters": 1
+  "newsletters": 2
  },
  "mercado": [
   {
    "nome": "Ibovespa",
    "grupo": "brasil",
-   "valor": "174.631",
-   "variacao_pct": -2.08
+   "valor": "171.665",
+   "variacao_pct": -0.56
   },
   {
    "nome": "Dolar (USD/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 5,5892",
-   "variacao_pct": 0.39
+   "valor": "R$ 5,5963",
+   "variacao_pct": 0.1
   },
   {
    "nome": "Euro (EUR/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 6,0868",
-   "variacao_pct": 0.55
+   "valor": "R$ 6,0505",
+   "variacao_pct": -0.23
   },
   {
    "nome": "S&P 500",
    "grupo": "global",
-   "valor": "7.404,20",
-   "variacao_pct": 0.81
+   "valor": "7.374,21",
+   "variacao_pct": -0.37
   },
   {
    "nome": "Nasdaq",
    "grupo": "global",
-   "valor": "24.800,05",
-   "variacao_pct": 1.31
+   "valor": "24.681,66",
+   "variacao_pct": -0.03
   },
   {
    "nome": "Treasury 10a",
    "grupo": "global",
-   "valor": "5,054%",
-   "variacao_pct": 2.66
+   "valor": "5,064%",
+   "variacao_pct": -0.24
   },
   {
    "nome": "Dolar (DXY)",
    "grupo": "global",
-   "valor": "104,67",
-   "variacao_pct": -0.05
+   "valor": "105,01",
+   "variacao_pct": 0.16
   },
   {
    "nome": "Petroleo WTI",
    "grupo": "commodity",
-   "valor": "US$ 87,35",
-   "variacao_pct": 1.09
+   "valor": "US$ 84,88",
+   "variacao_pct": -2.43
   },
   {
    "nome": "Ouro",
    "grupo": "commodity",
-   "valor": "US$ 3.634,40",
-   "variacao_pct": 0.18
+   "valor": "US$ 3.791,60",
+   "variacao_pct": 3.05
   },
   {
    "nome": "Bitcoin",
    "grupo": "cripto",
-   "valor": "US$ 60.004",
-   "variacao_pct": -0.98
+   "valor": "US$ 54.058",
+   "variacao_pct": -8.92
   },
   {
    "nome": "Ethereum",
    "grupo": "cripto",
-   "valor": "US$ 1.672,80",
-   "variacao_pct": -1.58
+   "valor": "US$ 1.598,04",
+   "variacao_pct": -3.67
   },
   {
    "nome": "Selic (meta)",
@@ -125,10 +125,10 @@
   }
  ],
  "secoes": {
-  "brasil": 326,
-  "global": 264,
-  "mundo": 229,
-  "tech": 309
+  "brasil": 331,
+  "global": 269,
+  "mundo": 233,
+  "tech": 314
  },
  "fontes": [
   {
@@ -136,24 +136,24 @@
    "citacoes": 185
   },
   {
-   "nome": "TechCrunch",
-   "citacoes": 165
+   "nome": "Financial Times",
+   "citacoes": 167
   },
   {
-   "nome": "Financial Times",
-   "citacoes": 164
+   "nome": "TechCrunch",
+   "citacoes": 167
   },
   {
    "nome": "CNBC",
-   "citacoes": 123
+   "citacoes": 125
   },
   {
    "nome": "CNBC World",
-   "citacoes": 117
+   "citacoes": 121
   },
   {
    "nome": "The Verge",
-   "citacoes": 109
+   "citacoes": 110
   },
   {
    "nome": "CNBC Top News",
@@ -161,15 +161,15 @@
   },
   {
    "nome": "BBC World",
-   "citacoes": 106
+   "citacoes": 107
   },
   {
    "nome": "InfoMoney",
-   "citacoes": 101
+   "citacoes": 103
   },
   {
    "nome": "WSJ Markets",
-   "citacoes": 77
+   "citacoes": 82
   },
   {
    "nome": "Brazil Journal",
@@ -181,11 +181,11 @@
   },
   {
    "nome": "G1",
-   "citacoes": 40
+   "citacoes": 42
   },
   {
    "nome": "MarketWatch",
-   "citacoes": 31
+   "citacoes": 33
   }
  ],
  "newsletters": [
@@ -199,7 +199,7 @@
   },
   {
    "nome": "Apollo",
-   "edicoes": 31
+   "edicoes": 32
   },
   {
    "nome": "Torsten Slok",
@@ -223,7 +223,7 @@
   },
   {
    "nome": "Era de Ouro",
-   "edicoes": 6
+   "edicoes": 7
   },
   {
    "nome": "Chamath Palihapitiya",
@@ -1719,6 +1719,19 @@
    "newsletters": 1,
    "destinatarios": 20,
    "curado_por": "gemini"
+  },
+  {
+   "data": "2026-12-03",
+   "itens": 19,
+   "secoes": {
+    "brasil": 5,
+    "global": 5,
+    "mundo": 4,
+    "tech": 5
+   },
+   "newsletters": 2,
+   "destinatarios": 20,
+   "curado_por": "manual"
   }
  ],
  "edicoes": [
@@ -2315,6 +2328,12 @@
    "assunto": "Daily Brief - 02/12 - Morte de Buffett e escrutínio da Nvidia",
    "itens": 9,
    "arquivo": "edicoes/2026-12-02.html"
+  },
+  {
+   "data": "2026-12-03",
+   "assunto": "Daily Brief - 03/12 - Alerta de criptografia derruba o bitcoin",
+   "itens": 19,
+   "arquivo": "edicoes/2026-12-03.html"
   }
  ]
 }
