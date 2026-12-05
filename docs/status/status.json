@@ -1,115 +1,115 @@
 {
- "gerado_em": "2026-12-04T16:50:15-03:00",
+ "gerado_em": "2026-12-05T07:22:41-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
-  "edicoes": 101,
-  "itens_curados": 1156,
+  "edicoes": 102,
+  "itens_curados": 1168,
   "feeds": 16,
   "indicadores": 13,
   "janela_horas": 30,
   "leitores": 20,
-  "sequencia": 101
+  "sequencia": 102
  },
  "hoje": {
-  "data": "2026-12-04",
+  "data": "2026-12-05",
   "entregue": true,
   "aviso_de_falha": false,
   "destinatarios": 20,
-  "hora": "07:25",
+  "hora": "07:22",
   "curado_por": "gemini"
  },
  "ultima_edicao": {
-  "data": "2026-12-04",
-  "numero": 101,
-  "assunto": "Daily Brief - 04/12 - Frustração com IA e pânico cripto",
-  "abertura": "Dúvidas sobre o retorno financeiro da IA e alertas sobre vulnerabilidades na criptografia derrubaram ativos de tecnologia e criptomoedas. No Brasil, o governo articula a segunda etapa do ajuste fiscal para economizar até **R$ 80 bilhões** anuais.",
-  "itens": 9,
+  "data": "2026-12-05",
+  "numero": 102,
+  "assunto": "Daily Brief - 05/12 - Payroll negativo e Nvidia adia balanço",
+  "abertura": "O mercado de trabalho americano perdeu vagas em novembro e reacendeu o alerta de desaceleração, enquanto a Nvidia tropeça em controles internos e adia seu balanço trimestral. No Brasil, a equipe econômica corre para apresentar um pacote fiscal de **R$ 80 bilhões** antes da troca do Congresso.",
+  "itens": 12,
   "secoes": [
    {
     "titulo": "Brasil",
-    "itens": 3
+    "itens": 4
    },
    {
     "titulo": "Global",
-    "itens": 1
+    "itens": 2
    },
    {
     "titulo": "Mundo",
-    "itens": 2
+    "itens": 3
    },
    {
     "titulo": "Tech e Cripto",
     "itens": 3
    }
   ],
-  "newsletters": 2
+  "newsletters": 1
  },
  "mercado": [
   {
    "nome": "Ibovespa",
    "grupo": "brasil",
-   "valor": "170.703",
-   "variacao_pct": -1.11
+   "valor": "170.284",
+   "variacao_pct": -0.25
   },
   {
    "nome": "Dolar (USD/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 5,6470",
-   "variacao_pct": 1.05
+   "valor": "R$ 5,7034",
+   "variacao_pct": 2.06
   },
   {
    "nome": "Euro (EUR/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 6,1069",
-   "variacao_pct": 0.89
+   "valor": "R$ 6,1618",
+   "variacao_pct": 1.79
   },
   {
    "nome": "S&P 500",
    "grupo": "global",
-   "valor": "7.405,98",
-   "variacao_pct": 0.06
+   "valor": "7.297,07",
+   "variacao_pct": -1.47
   },
   {
    "nome": "Nasdaq",
    "grupo": "global",
-   "valor": "24.773,02",
-   "variacao_pct": 0.34
+   "valor": "24.186,78",
+   "variacao_pct": -2.37
   },
   {
    "nome": "Treasury 10a",
    "grupo": "global",
-   "valor": "5,076%",
-   "variacao_pct": -0.0
+   "valor": "5,022%",
+   "variacao_pct": -1.06
   },
   {
    "nome": "Dolar (DXY)",
    "grupo": "global",
-   "valor": "105,25",
-   "variacao_pct": 0.2
+   "valor": "104,94",
+   "variacao_pct": -0.09
   },
   {
    "nome": "Petroleo WTI",
    "grupo": "commodity",
-   "valor": "US$ 82,74",
-   "variacao_pct": -1.92
+   "valor": "US$ 83,15",
+   "variacao_pct": -1.43
   },
   {
    "nome": "Ouro",
    "grupo": "commodity",
-   "valor": "US$ 3.660,30",
-   "variacao_pct": -2.93
+   "valor": "US$ 3.783,30",
+   "variacao_pct": 0.33
   },
   {
    "nome": "Bitcoin",
    "grupo": "cripto",
-   "valor": "US$ 50.567",
-   "variacao_pct": -5.85
+   "valor": "US$ 44.792",
+   "variacao_pct": -11.41
   },
   {
    "nome": "Ethereum",
    "grupo": "cripto",
-   "valor": "US$ 1.551,73",
-   "variacao_pct": 1.28
+   "valor": "US$ 1.414,55",
+   "variacao_pct": -8.83
   },
   {
    "nome": "Selic (meta)",
@@ -125,39 +125,39 @@
   }
  ],
  "secoes": {
-  "brasil": 334,
-  "global": 270,
-  "mundo": 235,
-  "tech": 317
+  "brasil": 338,
+  "global": 272,
+  "mundo": 238,
+  "tech": 320
  },
  "fontes": [
   {
    "nome": "G1 Economia",
-   "citacoes": 189
-  },
-  {
-   "nome": "TechCrunch",
-   "citacoes": 169
+   "citacoes": 193
   },
   {
    "nome": "Financial Times",
-   "citacoes": 168
+   "citacoes": 170
+  },
+  {
+   "nome": "TechCrunch",
+   "citacoes": 170
+  },
+  {
+   "nome": "CNBC World",
+   "citacoes": 127
   },
   {
    "nome": "CNBC",
    "citacoes": 125
   },
   {
-   "nome": "CNBC World",
-   "citacoes": 123
-  },
-  {
    "nome": "The Verge",
-   "citacoes": 110
+   "citacoes": 111
   },
   {
    "nome": "BBC World",
-   "citacoes": 108
+   "citacoes": 109
   },
   {
    "nome": "CNBC Top News",
@@ -165,19 +165,19 @@
   },
   {
    "nome": "InfoMoney",
-   "citacoes": 103
+   "citacoes": 104
   },
   {
    "nome": "WSJ Markets",
-   "citacoes": 83
+   "citacoes": 84
   },
   {
    "nome": "Brazil Journal",
-   "citacoes": 71
+   "citacoes": 72
   },
   {
    "nome": "NeoFeed",
-   "citacoes": 68
+   "citacoes": 70
   },
   {
    "nome": "G1",
@@ -199,7 +199,7 @@
   },
   {
    "nome": "Apollo",
-   "edicoes": 32
+   "edicoes": 33
   },
   {
    "nome": "Torsten Slok",
@@ -1745,6 +1745,19 @@
    "newsletters": 2,
    "destinatarios": 20,
    "curado_por": "gemini"
+  },
+  {
+   "data": "2026-12-05",
+   "itens": 12,
+   "secoes": {
+    "brasil": 4,
+    "global": 2,
+    "mundo": 3,
+    "tech": 3
+   },
+   "newsletters": 1,
+   "destinatarios": 20,
+   "curado_por": "gemini"
   }
  ],
  "edicoes": [
@@ -2353,6 +2366,12 @@
    "assunto": "Daily Brief - 04/12 - Frustração com IA e pânico cripto",
    "itens": 9,
    "arquivo": "edicoes/2026-12-04.html"
+  },
+  {
+   "data": "2026-12-05",
+   "assunto": "Daily Brief - 05/12 - Payroll negativo e Nvidia adia balanço",
+   "itens": 12,
+   "arquivo": "edicoes/2026-12-05.html"
   }
  ]
 }
