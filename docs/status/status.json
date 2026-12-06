@@ -1,45 +1,45 @@
 {
- "gerado_em": "2026-12-06T07:32:27-03:00",
+ "gerado_em": "2026-12-06T11:59:51-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
-  "edicoes": 102,
-  "itens_curados": 1168,
+  "edicoes": 103,
+  "itens_curados": 1184,
   "feeds": 16,
   "indicadores": 13,
   "janela_horas": 30,
   "leitores": 20,
-  "sequencia": 102
+  "sequencia": 103
  },
  "hoje": {
   "data": "2026-12-06",
-  "entregue": false,
+  "entregue": true,
   "aviso_de_falha": true,
-  "destinatarios": null,
-  "hora": "07:22",
-  "curado_por": "gemini"
+  "destinatarios": 20,
+  "hora": "11:59",
+  "curado_por": "manual"
  },
  "ultima_edicao": {
-  "data": "2026-12-05",
-  "numero": 102,
-  "assunto": "Daily Brief - 05/12 - Payroll negativo e Nvidia adia balanço",
-  "abertura": "O mercado de trabalho americano perdeu vagas em novembro e reacendeu o alerta de desaceleração, enquanto a Nvidia tropeça em controles internos e adia seu balanço trimestral. No Brasil, a equipe econômica corre para apresentar um pacote fiscal de **R$ 80 bilhões** antes da troca do Congresso.",
-  "itens": 12,
+  "data": "2026-12-06",
+  "numero": 103,
+  "assunto": "Daily Brief - 06/12 - IA abala criptografia e Nvidia",
+  "abertura": "A semana terminou com a IA no centro de duas crises: OpenAI e Anthropic confirmaram ter achado falhas na criptografia que protege a internet e prometem migrar seus sistemas até o **primeiro semestre de 2027**, enquanto a Nvidia arrastou o Nasdaq e o S&P 500 para baixo na sexta. Aqui, Lula ameaça rever as regras do Mercosul e o dólar fechou acima de R$ 5,70.",
+  "itens": 16,
   "secoes": [
    {
     "titulo": "Brasil",
-    "itens": 4
+    "itens": 3
    },
    {
     "titulo": "Global",
-    "itens": 2
+    "itens": 5
    },
    {
     "titulo": "Mundo",
-    "itens": 3
+    "itens": 4
    },
    {
     "titulo": "Tech e Cripto",
-    "itens": 3
+    "itens": 4
    }
   ],
   "newsletters": 1
@@ -54,8 +54,8 @@
   {
    "nome": "Dolar (USD/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 5,7034",
-   "variacao_pct": 2.06
+   "valor": "R$ 5,7004",
+   "variacao_pct": 0.74
   },
   {
    "nome": "Euro (EUR/BRL)",
@@ -102,14 +102,14 @@
   {
    "nome": "Bitcoin",
    "grupo": "cripto",
-   "valor": "US$ 44.792",
-   "variacao_pct": -11.41
+   "valor": "US$ 45.908",
+   "variacao_pct": 7.13
   },
   {
    "nome": "Ethereum",
    "grupo": "cripto",
-   "valor": "US$ 1.414,55",
-   "variacao_pct": -8.83
+   "valor": "US$ 1.424,98",
+   "variacao_pct": 8.96
   },
   {
    "nome": "Selic (meta)",
@@ -125,10 +125,10 @@
   }
  ],
  "secoes": {
-  "brasil": 338,
-  "global": 272,
-  "mundo": 238,
-  "tech": 320
+  "brasil": 341,
+  "global": 277,
+  "mundo": 242,
+  "tech": 324
  },
  "fontes": [
   {
@@ -137,23 +137,23 @@
   },
   {
    "nome": "Financial Times",
-   "citacoes": 170
+   "citacoes": 175
   },
   {
    "nome": "TechCrunch",
-   "citacoes": 170
+   "citacoes": 173
+  },
+  {
+   "nome": "CNBC",
+   "citacoes": 130
   },
   {
    "nome": "CNBC World",
    "citacoes": 127
   },
   {
-   "nome": "CNBC",
-   "citacoes": 125
-  },
-  {
    "nome": "The Verge",
-   "citacoes": 111
+   "citacoes": 112
   },
   {
    "nome": "BBC World",
@@ -165,7 +165,7 @@
   },
   {
    "nome": "InfoMoney",
-   "citacoes": 104
+   "citacoes": 106
   },
   {
    "nome": "WSJ Markets",
@@ -181,7 +181,7 @@
   },
   {
    "nome": "G1",
-   "citacoes": 42
+   "citacoes": 45
   },
   {
    "nome": "MarketWatch",
@@ -199,7 +199,7 @@
   },
   {
    "nome": "Apollo",
-   "edicoes": 33
+   "edicoes": 34
   },
   {
    "nome": "Torsten Slok",
@@ -1758,6 +1758,19 @@
    "newsletters": 1,
    "destinatarios": 20,
    "curado_por": "gemini"
+  },
+  {
+   "data": "2026-12-06",
+   "itens": 16,
+   "secoes": {
+    "brasil": 3,
+    "global": 5,
+    "mundo": 4,
+    "tech": 4
+   },
+   "newsletters": 1,
+   "destinatarios": 20,
+   "curado_por": "manual"
   }
  ],
  "edicoes": [
@@ -2372,6 +2385,12 @@
    "assunto": "Daily Brief - 05/12 - Payroll negativo e Nvidia adia balanço",
    "itens": 12,
    "arquivo": "edicoes/2026-12-05.html"
+  },
+  {
+   "data": "2026-12-06",
+   "assunto": "Daily Brief - 06/12 - IA abala criptografia e Nvidia",
+   "itens": 16,
+   "arquivo": "edicoes/2026-12-06.html"
   }
  ]
 }
