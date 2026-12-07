@@ -1,48 +1,48 @@
 {
- "gerado_em": "2026-12-07T07:37:23-03:00",
+ "gerado_em": "2026-12-07T09:08:32-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
-  "edicoes": 103,
-  "itens_curados": 1184,
+  "edicoes": 104,
+  "itens_curados": 1198,
   "feeds": 16,
   "indicadores": 13,
   "janela_horas": 30,
-  "leitores": 20,
-  "sequencia": 103
+  "leitores": 21,
+  "sequencia": 104
  },
  "hoje": {
   "data": "2026-12-07",
-  "entregue": false,
+  "entregue": true,
   "aviso_de_falha": true,
-  "destinatarios": null,
-  "hora": "11:59",
+  "destinatarios": 21,
+  "hora": "09:08",
   "curado_por": "manual"
  },
  "ultima_edicao": {
-  "data": "2026-12-06",
-  "numero": 103,
-  "assunto": "Daily Brief - 06/12 - IA abala criptografia e Nvidia",
-  "abertura": "A semana terminou com a IA no centro de duas crises: OpenAI e Anthropic confirmaram ter achado falhas na criptografia que protege a internet e prometem migrar seus sistemas até o **primeiro semestre de 2027**, enquanto a Nvidia arrastou o Nasdaq e o S&P 500 para baixo na sexta. Aqui, Lula ameaça rever as regras do Mercosul e o dólar fechou acima de R$ 5,70.",
-  "itens": 16,
+  "data": "2026-12-07",
+  "numero": 104,
+  "assunto": "Daily Brief - 07/12 - Semana de Fed, Copom e pacote fiscal",
+  "abertura": "A semana tem duas decisões de juros em direções opostas: o Fed deve subir na quarta e o Copom tende a manter a Selic em 13,75%. Aqui, o governo deve mandar ao Congresso o novo pacote fiscal, e lá fora Wall Street estreou o pregão de **23 horas** com a Nvidia ainda pesando sobre as bolsas.",
+  "itens": 14,
   "secoes": [
    {
     "titulo": "Brasil",
-    "itens": 3
+    "itens": 4
    },
    {
     "titulo": "Global",
-    "itens": 5
+    "itens": 4
    },
    {
     "titulo": "Mundo",
-    "itens": 4
+    "itens": 2
    },
    {
     "titulo": "Tech e Cripto",
     "itens": 4
    }
   ],
-  "newsletters": 1
+  "newsletters": 2
  },
  "mercado": [
   {
@@ -54,14 +54,14 @@
   {
    "nome": "Dolar (USD/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 5,7004",
-   "variacao_pct": 0.74
+   "valor": "R$ 5,7079",
+   "variacao_pct": 0.87
   },
   {
    "nome": "Euro (EUR/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 6,1618",
-   "variacao_pct": 1.79
+   "valor": "R$ 6,1951",
+   "variacao_pct": 1.35
   },
   {
    "nome": "S&P 500",
@@ -84,32 +84,32 @@
   {
    "nome": "Dolar (DXY)",
    "grupo": "global",
-   "valor": "104,94",
-   "variacao_pct": -0.09
+   "valor": "104,62",
+   "variacao_pct": -0.27
   },
   {
    "nome": "Petroleo WTI",
    "grupo": "commodity",
-   "valor": "US$ 83,15",
-   "variacao_pct": -1.43
+   "valor": "US$ 83,12",
+   "variacao_pct": -0.04
   },
   {
    "nome": "Ouro",
    "grupo": "commodity",
-   "valor": "US$ 3.783,30",
-   "variacao_pct": 0.33
+   "valor": "US$ 3.785,80",
+   "variacao_pct": 0.07
   },
   {
    "nome": "Bitcoin",
    "grupo": "cripto",
-   "valor": "US$ 45.908",
-   "variacao_pct": 7.13
+   "valor": "US$ 47.424",
+   "variacao_pct": 5.61
   },
   {
    "nome": "Ethereum",
    "grupo": "cripto",
-   "valor": "US$ 1.424,98",
-   "variacao_pct": 8.96
+   "valor": "US$ 1.475,05",
+   "variacao_pct": 5.13
   },
   {
    "nome": "Selic (meta)",
@@ -125,10 +125,10 @@
   }
  ],
  "secoes": {
-  "brasil": 341,
-  "global": 277,
-  "mundo": 242,
-  "tech": 324
+  "brasil": 345,
+  "global": 281,
+  "mundo": 244,
+  "tech": 328
  },
  "fontes": [
   {
@@ -137,15 +137,15 @@
   },
   {
    "nome": "Financial Times",
-   "citacoes": 175
+   "citacoes": 178
   },
   {
    "nome": "TechCrunch",
-   "citacoes": 173
+   "citacoes": 174
   },
   {
    "nome": "CNBC",
-   "citacoes": 130
+   "citacoes": 134
   },
   {
    "nome": "CNBC World",
@@ -153,7 +153,11 @@
   },
   {
    "nome": "The Verge",
-   "citacoes": 112
+   "citacoes": 113
+  },
+  {
+   "nome": "InfoMoney",
+   "citacoes": 109
   },
   {
    "nome": "BBC World",
@@ -164,16 +168,12 @@
    "citacoes": 107
   },
   {
-   "nome": "InfoMoney",
-   "citacoes": 106
-  },
-  {
    "nome": "WSJ Markets",
    "citacoes": 84
   },
   {
    "nome": "Brazil Journal",
-   "citacoes": 72
+   "citacoes": 74
   },
   {
    "nome": "NeoFeed",
@@ -1771,6 +1771,19 @@
    "newsletters": 1,
    "destinatarios": 20,
    "curado_por": "manual"
+  },
+  {
+   "data": "2026-12-07",
+   "itens": 14,
+   "secoes": {
+    "brasil": 4,
+    "global": 4,
+    "mundo": 2,
+    "tech": 4
+   },
+   "newsletters": 2,
+   "destinatarios": 21,
+   "curado_por": "manual"
   }
  ],
  "edicoes": [
@@ -2391,6 +2404,12 @@
    "assunto": "Daily Brief - 06/12 - IA abala criptografia e Nvidia",
    "itens": 16,
    "arquivo": "edicoes/2026-12-06.html"
+  },
+  {
+   "data": "2026-12-07",
+   "assunto": "Daily Brief - 07/12 - Semana de Fed, Copom e pacote fiscal",
+   "itens": 14,
+   "arquivo": "edicoes/2026-12-07.html"
   }
  ]
 }
