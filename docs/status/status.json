@@ -1,45 +1,45 @@
 {
- "gerado_em": "2026-12-10T07:31:18-03:00",
+ "gerado_em": "2026-12-10T08:52:05-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
-  "edicoes": 106,
-  "itens_curados": 1221,
+  "edicoes": 107,
+  "itens_curados": 1238,
   "feeds": 16,
   "indicadores": 13,
   "janela_horas": 30,
   "leitores": 22,
-  "sequencia": 106
+  "sequencia": 107
  },
  "hoje": {
   "data": "2026-12-10",
-  "entregue": false,
+  "entregue": true,
   "aviso_de_falha": true,
-  "destinatarios": null,
-  "hora": "07:31",
-  "curado_por": "gemini"
+  "destinatarios": 22,
+  "hora": "08:52",
+  "curado_por": "manual"
  },
  "ultima_edicao": {
-  "data": "2026-12-09",
-  "numero": 106,
-  "assunto": "Daily Brief - 09/12 - Superquarta com Copom, Fed e pacote fiscal",
-  "abertura": "O dia é marcado pela Superquarta de decisões de juros no Brasil e nos Estados Unidos, enquanto o mercado acompanha desdobramentos corporativos e pressões regulatórias. No cenário doméstico, a resistência do agronegócio ganha peso no debate do pacote fiscal de **R$ 100,4 bilhões**.",
-  "itens": 11,
+  "data": "2026-12-10",
+  "numero": 107,
+  "assunto": "Daily Brief - 10/12 - Fed sobe juros e IA volta a assustar",
+  "abertura": "O Fed subiu os juros e sinalizou mais duas altas em 2027, enquanto o Copom manteve a Selic. Em Brasília, a Câmara aprovou o primeiro projeto do ajuste fiscal, e lá fora a pausa de um data center de **US$ 45 bilhões** reacendeu o medo sobre o financiamento da IA.",
+  "itens": 17,
   "secoes": [
    {
     "titulo": "Brasil",
-    "itens": 4
+    "itens": 5
    },
    {
     "titulo": "Global",
-    "itens": 3
+    "itens": 4
    },
    {
     "titulo": "Mundo",
-    "itens": 1
+    "itens": 4
    },
    {
     "titulo": "Tech e Cripto",
-    "itens": 3
+    "itens": 4
    }
   ],
   "newsletters": 1
@@ -48,68 +48,68 @@
   {
    "nome": "Ibovespa",
    "grupo": "brasil",
-   "valor": "167.726",
-   "variacao_pct": -0.68
+   "valor": "168.112",
+   "variacao_pct": 0.23
   },
   {
    "nome": "Dolar (USD/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 5,7076",
-   "variacao_pct": 0.34
+   "valor": "R$ 5,6842",
+   "variacao_pct": -0.46
   },
   {
    "nome": "Euro (EUR/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 6,2046",
-   "variacao_pct": 0.39
+   "valor": "R$ 6,1836",
+   "variacao_pct": -0.26
   },
   {
    "nome": "S&P 500",
    "grupo": "global",
-   "valor": "7.257,08",
-   "variacao_pct": 0.48
+   "valor": "7.258,07",
+   "variacao_pct": 0.01
   },
   {
    "nome": "Nasdaq",
    "grupo": "global",
-   "valor": "24.026,10",
-   "variacao_pct": 0.84
+   "valor": "24.063,38",
+   "variacao_pct": 0.16
   },
   {
    "nome": "Treasury 10a",
    "grupo": "global",
-   "valor": "5,004%",
-   "variacao_pct": -0.0
+   "valor": "4,937%",
+   "variacao_pct": -1.34
   },
   {
    "nome": "Dolar (DXY)",
    "grupo": "global",
-   "valor": "104,73",
-   "variacao_pct": -0.01
+   "valor": "104,78",
+   "variacao_pct": 0.12
   },
   {
    "nome": "Petroleo WTI",
    "grupo": "commodity",
-   "valor": "US$ 82,21",
-   "variacao_pct": -0.1
+   "valor": "US$ 82,05",
+   "variacao_pct": 0.05
   },
   {
    "nome": "Ouro",
    "grupo": "commodity",
-   "valor": "US$ 3.807,40",
-   "variacao_pct": 0.27
+   "valor": "US$ 3.809,60",
+   "variacao_pct": 0.21
   },
   {
    "nome": "Bitcoin",
    "grupo": "cripto",
-   "valor": "US$ 48.497",
-   "variacao_pct": 1.95
+   "valor": "US$ 48.158",
+   "variacao_pct": -0.91
   },
   {
    "nome": "Ethereum",
    "grupo": "cripto",
-   "valor": "US$ 1.440,81",
-   "variacao_pct": -0.27
+   "valor": "US$ 1.471,13",
+   "variacao_pct": 1.85
   },
   {
    "nome": "Selic (meta)",
@@ -125,10 +125,10 @@
   }
  ],
  "secoes": {
-  "brasil": 352,
-  "global": 286,
-  "mundo": 248,
-  "tech": 335
+  "brasil": 357,
+  "global": 290,
+  "mundo": 252,
+  "tech": 339
  },
  "fontes": [
   {
@@ -137,7 +137,7 @@
   },
   {
    "nome": "Financial Times",
-   "citacoes": 180
+   "citacoes": 185
   },
   {
    "nome": "TechCrunch",
@@ -145,7 +145,7 @@
   },
   {
    "nome": "CNBC",
-   "citacoes": 134
+   "citacoes": 135
   },
   {
    "nome": "CNBC World",
@@ -173,19 +173,19 @@
   },
   {
    "nome": "Brazil Journal",
-   "citacoes": 76
+   "citacoes": 78
   },
   {
    "nome": "NeoFeed",
-   "citacoes": 73
+   "citacoes": 76
   },
   {
    "nome": "G1",
-   "citacoes": 45
+   "citacoes": 46
   },
   {
    "nome": "MarketWatch",
-   "citacoes": 33
+   "citacoes": 36
   }
  ],
  "newsletters": [
@@ -1810,6 +1810,19 @@
    "newsletters": 1,
    "destinatarios": 22,
    "curado_por": "gemini"
+  },
+  {
+   "data": "2026-12-10",
+   "itens": 17,
+   "secoes": {
+    "brasil": 5,
+    "global": 4,
+    "mundo": 4,
+    "tech": 4
+   },
+   "newsletters": 1,
+   "destinatarios": 22,
+   "curado_por": "manual"
   }
  ],
  "edicoes": [
@@ -2448,6 +2461,12 @@
    "assunto": "Daily Brief - 09/12 - Superquarta com Copom, Fed e pacote fiscal",
    "itens": 11,
    "arquivo": "edicoes/2026-12-09.html"
+  },
+  {
+   "data": "2026-12-10",
+   "assunto": "Daily Brief - 10/12 - Fed sobe juros e IA volta a assustar",
+   "itens": 17,
+   "arquivo": "edicoes/2026-12-10.html"
   }
  ]
 }
