@@ -1,29 +1,29 @@
 {
- "gerado_em": "2026-12-12T01:24:02-03:00",
+ "gerado_em": "2026-12-12T07:22:18-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
-  "edicoes": 108,
-  "itens_curados": 1247,
+  "edicoes": 109,
+  "itens_curados": 1257,
   "feeds": 16,
   "indicadores": 13,
   "janela_horas": 30,
   "leitores": 22,
-  "sequencia": 108
+  "sequencia": 109
  },
  "hoje": {
   "data": "2026-12-12",
-  "entregue": false,
+  "entregue": true,
   "aviso_de_falha": false,
-  "destinatarios": null,
-  "hora": "07:25",
+  "destinatarios": 22,
+  "hora": "07:22",
   "curado_por": "gemini"
  },
  "ultima_edicao": {
-  "data": "2026-12-11",
-  "numero": 108,
-  "assunto": "Daily Brief - 11/12 - Avanço fiscal e liquidação tech",
-  "abertura": "A Câmara dos Deputados aprovou a taxação de big techs e a PEC fiscal com projeção de **R$ 18 bilhões** adicionais, enquanto Bolsas globais enfrentam liquidação generalizada. O mercado reavalia os custos da inteligência artificial sob o risco de novas altas de juros pelo Fed.",
-  "itens": 9,
+  "data": "2026-12-12",
+  "numero": 109,
+  "assunto": "Daily Brief - 12/12 - Cide Digital e trégua de Natal",
+  "abertura": "O Congresso concluiu a votação do pacote fiscal ao aprovar a cobrança sobre big techs e promulgar o travamento de despesas, enquanto os EUA estenderam o orçamento para evitar a paralisação do governo. No front geopolítico, Ucrânia e Rússia sinalizaram concordância com um **cessar-fogo de fim de ano** mediado por Donald Trump.",
+  "itens": 10,
   "secoes": [
    {
     "titulo": "Brasil",
@@ -39,7 +39,7 @@
    },
    {
     "titulo": "Tech e Cripto",
-    "itens": 2
+    "itens": 3
    }
   ],
   "newsletters": 2
@@ -48,68 +48,68 @@
   {
    "nome": "Ibovespa",
    "grupo": "brasil",
-   "valor": "165.566",
-   "variacao_pct": -1.51
+   "valor": "165.174",
+   "variacao_pct": -0.24
   },
   {
    "nome": "Dolar (USD/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 5,7633",
-   "variacao_pct": 1.53
+   "valor": "R$ 5,7445",
+   "variacao_pct": 1.2
   },
   {
    "nome": "Euro (EUR/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 6,2537",
-   "variacao_pct": 1.25
+   "valor": "R$ 6,1936",
+   "variacao_pct": 0.27
   },
   {
    "nome": "S&P 500",
    "grupo": "global",
-   "valor": "7.046,57",
-   "variacao_pct": -2.91
+   "valor": "7.066,17",
+   "variacao_pct": 0.28
   },
   {
    "nome": "Nasdaq",
    "grupo": "global",
-   "valor": "23.334,34",
-   "variacao_pct": -3.03
+   "valor": "23.587,96",
+   "variacao_pct": 1.09
   },
   {
    "nome": "Treasury 10a",
    "grupo": "global",
-   "valor": "4,929%",
-   "variacao_pct": -0.16
+   "valor": "4,883%",
+   "variacao_pct": -0.93
   },
   {
    "nome": "Dolar (DXY)",
    "grupo": "global",
-   "valor": "104,99",
-   "variacao_pct": -0.64
+   "valor": "105,49",
+   "variacao_pct": -0.17
   },
   {
    "nome": "Petroleo WTI",
    "grupo": "commodity",
-   "valor": "US$ 78,13",
-   "variacao_pct": -4.61
+   "valor": "US$ 77,20",
+   "variacao_pct": -5.75
   },
   {
    "nome": "Ouro",
    "grupo": "commodity",
-   "valor": "US$ 3.752,80",
-   "variacao_pct": 0.19
+   "valor": "US$ 3.743,70",
+   "variacao_pct": -0.06
   },
   {
    "nome": "Bitcoin",
    "grupo": "cripto",
-   "valor": "US$ 46.882",
-   "variacao_pct": -1.92
+   "valor": "US$ 47.622",
+   "variacao_pct": 1.66
   },
   {
    "nome": "Ethereum",
    "grupo": "cripto",
-   "valor": "US$ 1.458,13",
-   "variacao_pct": -0.28
+   "valor": "US$ 1.460,86",
+   "variacao_pct": 0.28
   },
   {
    "nome": "Selic (meta)",
@@ -120,28 +120,28 @@
   {
    "nome": "IPCA (mensal)",
    "grupo": "brasil",
-   "valor": "0,14%",
+   "valor": "0,36%",
    "variacao_pct": null
   }
  ],
  "secoes": {
-  "brasil": 360,
-  "global": 292,
-  "mundo": 254,
-  "tech": 341
+  "brasil": 363,
+  "global": 294,
+  "mundo": 256,
+  "tech": 344
  },
  "fontes": [
   {
    "nome": "G1 Economia",
-   "citacoes": 198
+   "citacoes": 201
   },
   {
    "nome": "Financial Times",
-   "citacoes": 187
+   "citacoes": 190
   },
   {
    "nome": "TechCrunch",
-   "citacoes": 182
+   "citacoes": 184
   },
   {
    "nome": "CNBC",
@@ -149,15 +149,15 @@
   },
   {
    "nome": "CNBC World",
-   "citacoes": 133
+   "citacoes": 134
   },
   {
    "nome": "The Verge",
-   "citacoes": 117
+   "citacoes": 118
   },
   {
    "nome": "BBC World",
-   "citacoes": 114
+   "citacoes": 116
   },
   {
    "nome": "InfoMoney",
@@ -165,19 +165,19 @@
   },
   {
    "nome": "CNBC Top News",
-   "citacoes": 109
+   "citacoes": 111
   },
   {
    "nome": "WSJ Markets",
    "citacoes": 88
   },
   {
-   "nome": "Brazil Journal",
+   "nome": "NeoFeed",
    "citacoes": 78
   },
   {
-   "nome": "NeoFeed",
-   "citacoes": 77
+   "nome": "Brazil Journal",
+   "citacoes": 78
   },
   {
    "nome": "G1",
@@ -199,7 +199,7 @@
   },
   {
    "nome": "Apollo",
-   "edicoes": 34
+   "edicoes": 35
   },
   {
    "nome": "Boston Consulting Group",
@@ -1836,6 +1836,19 @@
    "newsletters": 2,
    "destinatarios": 22,
    "curado_por": "gemini"
+  },
+  {
+   "data": "2026-12-12",
+   "itens": 10,
+   "secoes": {
+    "brasil": 3,
+    "global": 2,
+    "mundo": 2,
+    "tech": 3
+   },
+   "newsletters": 2,
+   "destinatarios": 22,
+   "curado_por": "gemini"
   }
  ],
  "edicoes": [
@@ -2486,6 +2499,12 @@
    "assunto": "Daily Brief - 11/12 - Avanço fiscal e liquidação tech",
    "itens": 9,
    "arquivo": "edicoes/2026-12-11.html"
+  },
+  {
+   "data": "2026-12-12",
+   "assunto": "Daily Brief - 12/12 - Cide Digital e trégua de Natal",
+   "itens": 10,
+   "arquivo": "edicoes/2026-12-12.html"
   }
  ]
 }
