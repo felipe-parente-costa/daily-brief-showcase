@@ -1,48 +1,48 @@
 {
- "gerado_em": "2026-12-13T00:06:13-03:00",
+ "gerado_em": "2026-12-13T07:22:37-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
-  "edicoes": 109,
-  "itens_curados": 1257,
+  "edicoes": 110,
+  "itens_curados": 1268,
   "feeds": 16,
   "indicadores": 13,
   "janela_horas": 30,
   "leitores": 22,
-  "sequencia": 109
+  "sequencia": 110
  },
  "hoje": {
   "data": "2026-12-13",
-  "entregue": false,
+  "entregue": true,
   "aviso_de_falha": false,
-  "destinatarios": null,
-  "hora": "07:21",
+  "destinatarios": 22,
+  "hora": "07:22",
   "curado_por": "gemini"
  },
  "ultima_edicao": {
-  "data": "2026-12-12",
-  "numero": 109,
-  "assunto": "Daily Brief - 12/12 - Cide Digital e trégua de Natal",
-  "abertura": "O Congresso concluiu a votação do pacote fiscal ao aprovar a cobrança sobre big techs e promulgar o travamento de despesas, enquanto os EUA estenderam o orçamento para evitar a paralisação do governo. No front geopolítico, Ucrânia e Rússia sinalizaram concordância com um **cessar-fogo de fim de ano** mediado por Donald Trump.",
-  "itens": 10,
+  "data": "2026-12-13",
+  "numero": 110,
+  "assunto": "Daily Brief - 13/12 - Orçamento americano e PEC fiscal",
+  "abertura": "O governo americano promulgou a prorrogação orçamentária até **março** para evitar uma paralisação, enquanto em Brasília a PEC do ajuste avança no Congresso com forte pressão política por concessões. No radar de mercado, o setor farmacêutico movimenta fusões bilionárias enquanto startups de inteligência artificial enfrentam questionamentos sobre o ritmo de receita.",
+  "itens": 11,
   "secoes": [
    {
     "titulo": "Brasil",
-    "itens": 3
+    "itens": 2
    },
    {
     "titulo": "Global",
-    "itens": 2
+    "itens": 3
    },
    {
     "titulo": "Mundo",
-    "itens": 2
+    "itens": 3
    },
    {
     "titulo": "Tech e Cripto",
     "itens": 3
    }
   ],
-  "newsletters": 2
+  "newsletters": 3
  },
  "mercado": [
   {
@@ -102,50 +102,38 @@
   {
    "nome": "Bitcoin",
    "grupo": "cripto",
-   "valor": "US$ 47.622",
-   "variacao_pct": 1.66
+   "valor": "US$ 48.036",
+   "variacao_pct": 0.84
   },
   {
    "nome": "Ethereum",
    "grupo": "cripto",
-   "valor": "US$ 1.460,86",
-   "variacao_pct": 0.28
-  },
-  {
-   "nome": "Selic (meta)",
-   "grupo": "brasil",
-   "valor": "13,75% a.a.",
-   "variacao_pct": null
-  },
-  {
-   "nome": "IPCA (mensal)",
-   "grupo": "brasil",
-   "valor": "0,36%",
-   "variacao_pct": null
+   "valor": "US$ 1.483,79",
+   "variacao_pct": 1.56
   }
  ],
  "secoes": {
-  "brasil": 363,
-  "global": 294,
-  "mundo": 256,
-  "tech": 344
+  "brasil": 365,
+  "global": 297,
+  "mundo": 259,
+  "tech": 347
  },
  "fontes": [
   {
    "nome": "G1 Economia",
-   "citacoes": 201
+   "citacoes": 202
   },
   {
    "nome": "Financial Times",
-   "citacoes": 190
+   "citacoes": 192
   },
   {
    "nome": "TechCrunch",
-   "citacoes": 184
+   "citacoes": 185
   },
   {
    "nome": "CNBC",
-   "citacoes": 135
+   "citacoes": 136
   },
   {
    "nome": "CNBC World",
@@ -153,15 +141,15 @@
   },
   {
    "nome": "The Verge",
-   "citacoes": 118
+   "citacoes": 119
   },
   {
    "nome": "BBC World",
-   "citacoes": 116
+   "citacoes": 118
   },
   {
    "nome": "InfoMoney",
-   "citacoes": 113
+   "citacoes": 114
   },
   {
    "nome": "CNBC Top News",
@@ -169,14 +157,14 @@
   },
   {
    "nome": "WSJ Markets",
-   "citacoes": 88
-  },
-  {
-   "nome": "NeoFeed",
-   "citacoes": 78
+   "citacoes": 89
   },
   {
    "nome": "Brazil Journal",
+   "citacoes": 79
+  },
+  {
+   "nome": "NeoFeed",
    "citacoes": 78
   },
   {
@@ -195,7 +183,7 @@
   },
   {
    "nome": "Apollo Global Management",
-   "edicoes": 39
+   "edicoes": 40
   },
   {
    "nome": "Apollo",
@@ -203,7 +191,7 @@
   },
   {
    "nome": "Boston Consulting Group",
-   "edicoes": 15
+   "edicoes": 16
   },
   {
    "nome": "Torsten Slok",
@@ -235,14 +223,14 @@
    "nome": "IPCA (mensal)",
    "secao": "brasil",
    "tipo": "mercado",
-   "falhas": 1,
+   "falhas": 2,
    "dias": 30
   },
   {
    "nome": "Selic (meta)",
    "secao": "brasil",
    "tipo": "mercado",
-   "falhas": 1,
+   "falhas": 2,
    "dias": 30
   },
   {
@@ -1849,6 +1837,19 @@
    "newsletters": 2,
    "destinatarios": 22,
    "curado_por": "gemini"
+  },
+  {
+   "data": "2026-12-13",
+   "itens": 11,
+   "secoes": {
+    "brasil": 2,
+    "global": 3,
+    "mundo": 3,
+    "tech": 3
+   },
+   "newsletters": 3,
+   "destinatarios": 22,
+   "curado_por": "gemini"
   }
  ],
  "edicoes": [
@@ -2505,6 +2506,12 @@
    "assunto": "Daily Brief - 12/12 - Cide Digital e trégua de Natal",
    "itens": 10,
    "arquivo": "edicoes/2026-12-12.html"
+  },
+  {
+   "data": "2026-12-13",
+   "assunto": "Daily Brief - 13/12 - Orçamento americano e PEC fiscal",
+   "itens": 11,
+   "arquivo": "edicoes/2026-12-13.html"
   }
  ]
 }
