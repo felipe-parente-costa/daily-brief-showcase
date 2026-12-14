@@ -1,33 +1,33 @@
 {
- "gerado_em": "2026-12-13T23:35:09-03:00",
+ "gerado_em": "2026-12-14T07:28:50-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
-  "edicoes": 110,
-  "itens_curados": 1268,
+  "edicoes": 111,
+  "itens_curados": 1279,
   "feeds": 16,
   "indicadores": 13,
   "janela_horas": 30,
-  "leitores": 22,
-  "sequencia": 110
+  "leitores": 23,
+  "sequencia": 111
  },
  "hoje": {
-  "data": "2026-12-13",
+  "data": "2026-12-14",
   "entregue": true,
   "aviso_de_falha": false,
-  "destinatarios": 22,
-  "hora": "07:22",
+  "destinatarios": 23,
+  "hora": "07:28",
   "curado_por": "gemini"
  },
  "ultima_edicao": {
-  "data": "2026-12-13",
-  "numero": 110,
-  "assunto": "Daily Brief - 13/12 - Orçamento americano e PEC fiscal",
-  "abertura": "O governo americano promulgou a prorrogação orçamentária até **março** para evitar uma paralisação, enquanto em Brasília a PEC do ajuste avança no Congresso com forte pressão política por concessões. No radar de mercado, o setor farmacêutico movimenta fusões bilionárias enquanto startups de inteligência artificial enfrentam questionamentos sobre o ritmo de receita.",
+  "data": "2026-12-14",
+  "numero": 111,
+  "assunto": "Daily Brief - 14/12 - Curva de juros americana e pressão fiscal no Congresso",
+  "abertura": "Uma semana decisiva para a política monetária começa com a curva de juros dos EUA atingindo a menor inclinação em **dois anos**. No Brasil, a pauta do Congresso volta a pressionar as contas públicas com vetos a reajustes salariais e mudanças na tributação da renda fixa. No setor corporativo, grandes vendas de ativos e emissões bilionárias de dívida em IA marcam os últimos dias de liquidez do ano.",
   "itens": 11,
   "secoes": [
    {
     "titulo": "Brasil",
-    "itens": 2
+    "itens": 4
    },
    {
     "titulo": "Global",
@@ -35,14 +35,14 @@
    },
    {
     "titulo": "Mundo",
-    "itens": 3
+    "itens": 2
    },
    {
     "titulo": "Tech e Cripto",
-    "itens": 3
+    "itens": 2
    }
   ],
-  "newsletters": 3
+  "newsletters": 2
  },
  "mercado": [
   {
@@ -54,14 +54,14 @@
   {
    "nome": "Dolar (USD/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 5,7445",
-   "variacao_pct": 1.2
+   "valor": "R$ 5,7481",
+   "variacao_pct": -0.47
   },
   {
    "nome": "Euro (EUR/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 6,1936",
-   "variacao_pct": 0.27
+   "valor": "R$ 6,1824",
+   "variacao_pct": -0.4
   },
   {
    "nome": "S&P 500",
@@ -84,39 +84,51 @@
   {
    "nome": "Dolar (DXY)",
    "grupo": "global",
-   "valor": "105,49",
-   "variacao_pct": -0.17
+   "valor": "105,74",
+   "variacao_pct": 0.22
   },
   {
    "nome": "Petroleo WTI",
    "grupo": "commodity",
-   "valor": "US$ 77,20",
-   "variacao_pct": -5.75
+   "valor": "US$ 78,35",
+   "variacao_pct": 1.49
   },
   {
    "nome": "Ouro",
    "grupo": "commodity",
-   "valor": "US$ 3.743,70",
-   "variacao_pct": -0.06
+   "valor": "US$ 3.711,20",
+   "variacao_pct": -0.87
   },
   {
    "nome": "Bitcoin",
    "grupo": "cripto",
-   "valor": "US$ 48.036",
-   "variacao_pct": 0.84
+   "valor": "US$ 46.841",
+   "variacao_pct": -2.35
   },
   {
    "nome": "Ethereum",
    "grupo": "cripto",
-   "valor": "US$ 1.483,79",
-   "variacao_pct": 1.56
+   "valor": "US$ 1.454,74",
+   "variacao_pct": -1.76
+  },
+  {
+   "nome": "Selic (meta)",
+   "grupo": "brasil",
+   "valor": "13,75% a.a.",
+   "variacao_pct": null
+  },
+  {
+   "nome": "IPCA (mensal)",
+   "grupo": "brasil",
+   "valor": "0,36%",
+   "variacao_pct": null
   }
  ],
  "secoes": {
-  "brasil": 365,
-  "global": 297,
-  "mundo": 259,
-  "tech": 347
+  "brasil": 369,
+  "global": 300,
+  "mundo": 261,
+  "tech": 349
  },
  "fontes": [
   {
@@ -125,19 +137,19 @@
   },
   {
    "nome": "Financial Times",
-   "citacoes": 192
+   "citacoes": 194
   },
   {
    "nome": "TechCrunch",
    "citacoes": 185
   },
   {
-   "nome": "CNBC",
+   "nome": "CNBC World",
    "citacoes": 136
   },
   {
-   "nome": "CNBC World",
-   "citacoes": 134
+   "nome": "CNBC",
+   "citacoes": 136
   },
   {
    "nome": "The Verge",
@@ -145,23 +157,23 @@
   },
   {
    "nome": "BBC World",
-   "citacoes": 118
+   "citacoes": 119
   },
   {
    "nome": "InfoMoney",
-   "citacoes": 114
+   "citacoes": 118
   },
   {
    "nome": "CNBC Top News",
-   "citacoes": 111
+   "citacoes": 114
   },
   {
    "nome": "WSJ Markets",
-   "citacoes": 89
+   "citacoes": 90
   },
   {
    "nome": "Brazil Journal",
-   "citacoes": 79
+   "citacoes": 80
   },
   {
    "nome": "NeoFeed",
@@ -183,7 +195,7 @@
   },
   {
    "nome": "Apollo Global Management",
-   "edicoes": 40
+   "edicoes": 41
   },
   {
    "nome": "Apollo",
@@ -203,7 +215,7 @@
   },
   {
    "nome": "Bain & Company",
-   "edicoes": 13
+   "edicoes": 14
   },
   {
    "nome": "GaryVee",
@@ -1850,6 +1862,19 @@
    "newsletters": 3,
    "destinatarios": 22,
    "curado_por": "gemini"
+  },
+  {
+   "data": "2026-12-14",
+   "itens": 11,
+   "secoes": {
+    "brasil": 4,
+    "global": 3,
+    "mundo": 2,
+    "tech": 2
+   },
+   "newsletters": 2,
+   "destinatarios": 23,
+   "curado_por": "gemini"
   }
  ],
  "edicoes": [
@@ -2512,6 +2537,12 @@
    "assunto": "Daily Brief - 13/12 - Orçamento americano e PEC fiscal",
    "itens": 11,
    "arquivo": "edicoes/2026-12-13.html"
+  },
+  {
+   "data": "2026-12-14",
+   "assunto": "Daily Brief - 14/12 - Curva de juros americana e pressão fiscal no Congresso",
+   "itens": 11,
+   "arquivo": "edicoes/2026-12-14.html"
   }
  ]
 }
