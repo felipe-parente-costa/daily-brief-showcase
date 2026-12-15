@@ -1,37 +1,37 @@
 {
- "gerado_em": "2026-12-15T05:50:28-03:00",
+ "gerado_em": "2026-12-15T07:34:09-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
-  "edicoes": 111,
-  "itens_curados": 1279,
+  "edicoes": 112,
+  "itens_curados": 1288,
   "feeds": 16,
   "indicadores": 13,
   "janela_horas": 30,
   "leitores": 23,
-  "sequencia": 111
+  "sequencia": 112
  },
  "hoje": {
   "data": "2026-12-15",
-  "entregue": false,
+  "entregue": true,
   "aviso_de_falha": false,
-  "destinatarios": null,
-  "hora": "07:28",
+  "destinatarios": 23,
+  "hora": "07:34",
   "curado_por": "gemini"
  },
  "ultima_edicao": {
-  "data": "2026-12-14",
-  "numero": 111,
-  "assunto": "Daily Brief - 14/12 - Curva de juros americana e pressão fiscal no Congresso",
-  "abertura": "Uma semana decisiva para a política monetária começa com a curva de juros dos EUA atingindo a menor inclinação em **dois anos**. No Brasil, a pauta do Congresso volta a pressionar as contas públicas com vetos a reajustes salariais e mudanças na tributação da renda fixa. No setor corporativo, grandes vendas de ativos e emissões bilionárias de dívida em IA marcam os últimos dias de liquidez do ano.",
-  "itens": 11,
+  "data": "2026-12-15",
+  "numero": 112,
+  "assunto": "Daily Brief - 15/12 - Wall Street corta projeções e EUA fecham acordos no G20",
+  "abertura": "O encerramento do ano aproxima-se com revisões para baixo nas projeções de Wall Street e incertezas sobre a condução dos juros nos EUA. No ambiente geopolítico, a cúpula do G20 acelera acordos bilaterais antes do fim da trégua tarifária sino-americana, enquanto o setor de tecnologia intensifica a automação autônoma de processos corporativos.",
+  "itens": 9,
   "secoes": [
    {
     "titulo": "Brasil",
-    "itens": 4
+    "itens": 3
    },
    {
     "titulo": "Global",
-    "itens": 3
+    "itens": 1
    },
    {
     "titulo": "Mundo",
@@ -39,7 +39,7 @@
    },
    {
     "titulo": "Tech e Cripto",
-    "itens": 2
+    "itens": 3
    }
   ],
   "newsletters": 2
@@ -48,68 +48,68 @@
   {
    "nome": "Ibovespa",
    "grupo": "brasil",
-   "valor": "165.174",
-   "variacao_pct": -0.24
+   "valor": "163.550",
+   "variacao_pct": -0.98
   },
   {
    "nome": "Dolar (USD/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 5,7481",
-   "variacao_pct": -0.47
+   "valor": "R$ 5,7686",
+   "variacao_pct": 0.43
   },
   {
    "nome": "Euro (EUR/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 6,1824",
-   "variacao_pct": -0.4
+   "valor": "R$ 6,1949",
+   "variacao_pct": 0.05
   },
   {
    "nome": "S&P 500",
    "grupo": "global",
-   "valor": "7.066,17",
-   "variacao_pct": 0.28
+   "valor": "6.984,58",
+   "variacao_pct": -1.15
   },
   {
    "nome": "Nasdaq",
    "grupo": "global",
-   "valor": "23.587,96",
-   "variacao_pct": 1.09
+   "valor": "23.308,75",
+   "variacao_pct": -1.18
   },
   {
    "nome": "Treasury 10a",
    "grupo": "global",
-   "valor": "4,883%",
-   "variacao_pct": -0.93
+   "valor": "4,859%",
+   "variacao_pct": -0.49
   },
   {
    "nome": "Dolar (DXY)",
    "grupo": "global",
-   "valor": "105,74",
-   "variacao_pct": 0.22
+   "valor": "105,96",
+   "variacao_pct": 0.04
   },
   {
    "nome": "Petroleo WTI",
    "grupo": "commodity",
-   "valor": "US$ 78,35",
-   "variacao_pct": 1.49
+   "valor": "US$ 76,91",
+   "variacao_pct": -0.79
   },
   {
    "nome": "Ouro",
    "grupo": "commodity",
-   "valor": "US$ 3.711,20",
-   "variacao_pct": -0.87
+   "valor": "US$ 3.728,40",
+   "variacao_pct": 1.05
   },
   {
    "nome": "Bitcoin",
    "grupo": "cripto",
-   "valor": "US$ 46.841",
-   "variacao_pct": -2.35
+   "valor": "US$ 45.069",
+   "variacao_pct": -3.85
   },
   {
    "nome": "Ethereum",
    "grupo": "cripto",
-   "valor": "US$ 1.454,74",
-   "variacao_pct": -1.76
+   "valor": "US$ 1.379,42",
+   "variacao_pct": -5.41
   },
   {
    "nome": "Selic (meta)",
@@ -125,27 +125,27 @@
   }
  ],
  "secoes": {
-  "brasil": 369,
-  "global": 300,
-  "mundo": 261,
-  "tech": 349
+  "brasil": 372,
+  "global": 301,
+  "mundo": 263,
+  "tech": 352
  },
  "fontes": [
   {
    "nome": "G1 Economia",
-   "citacoes": 202
+   "citacoes": 206
   },
   {
    "nome": "Financial Times",
-   "citacoes": 194
+   "citacoes": 195
   },
   {
    "nome": "TechCrunch",
-   "citacoes": 185
+   "citacoes": 188
   },
   {
    "nome": "CNBC World",
-   "citacoes": 136
+   "citacoes": 137
   },
   {
    "nome": "CNBC",
@@ -153,19 +153,19 @@
   },
   {
    "nome": "The Verge",
-   "citacoes": 119
+   "citacoes": 121
+  },
+  {
+   "nome": "InfoMoney",
+   "citacoes": 120
   },
   {
    "nome": "BBC World",
    "citacoes": 119
   },
   {
-   "nome": "InfoMoney",
-   "citacoes": 118
-  },
-  {
    "nome": "CNBC Top News",
-   "citacoes": 114
+   "citacoes": 115
   },
   {
    "nome": "WSJ Markets",
@@ -185,7 +185,7 @@
   },
   {
    "nome": "MarketWatch",
-   "citacoes": 36
+   "citacoes": 37
   }
  ],
  "newsletters": [
@@ -195,7 +195,7 @@
   },
   {
    "nome": "Apollo Global Management",
-   "edicoes": 41
+   "edicoes": 42
   },
   {
    "nome": "Apollo",
@@ -203,7 +203,7 @@
   },
   {
    "nome": "Boston Consulting Group",
-   "edicoes": 16
+   "edicoes": 17
   },
   {
    "nome": "Torsten Slok",
@@ -1875,6 +1875,19 @@
    "newsletters": 2,
    "destinatarios": 23,
    "curado_por": "gemini"
+  },
+  {
+   "data": "2026-12-15",
+   "itens": 9,
+   "secoes": {
+    "brasil": 3,
+    "global": 1,
+    "mundo": 2,
+    "tech": 3
+   },
+   "newsletters": 2,
+   "destinatarios": 23,
+   "curado_por": "gemini"
   }
  ],
  "edicoes": [
@@ -2543,6 +2556,12 @@
    "assunto": "Daily Brief - 14/12 - Curva de juros americana e pressão fiscal no Congresso",
    "itens": 11,
    "arquivo": "edicoes/2026-12-14.html"
+  },
+  {
+   "data": "2026-12-15",
+   "assunto": "Daily Brief - 15/12 - Wall Street corta projeções e EUA fecham acordos no G20",
+   "itens": 9,
+   "arquivo": "edicoes/2026-12-15.html"
   }
  ]
 }
