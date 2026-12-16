@@ -1,37 +1,37 @@
 {
- "gerado_em": "2026-12-16T02:08:37-03:00",
+ "gerado_em": "2026-12-16T07:29:43-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
-  "edicoes": 112,
-  "itens_curados": 1288,
+  "edicoes": 113,
+  "itens_curados": 1300,
   "feeds": 16,
   "indicadores": 13,
   "janela_horas": 30,
   "leitores": 23,
-  "sequencia": 112
+  "sequencia": 113
  },
  "hoje": {
   "data": "2026-12-16",
-  "entregue": false,
+  "entregue": true,
   "aviso_de_falha": false,
-  "destinatarios": null,
-  "hora": "07:33",
+  "destinatarios": 23,
+  "hora": "07:29",
   "curado_por": "gemini"
  },
  "ultima_edicao": {
-  "data": "2026-12-15",
-  "numero": 112,
-  "assunto": "Daily Brief - 15/12 - Wall Street corta projeções e EUA fecham acordos no G20",
-  "abertura": "O encerramento do ano aproxima-se com revisões para baixo nas projeções de Wall Street e incertezas sobre a condução dos juros nos EUA. No ambiente geopolítico, a cúpula do G20 acelera acordos bilaterais antes do fim da trégua tarifária sino-americana, enquanto o setor de tecnologia intensifica a automação autônoma de processos corporativos.",
-  "itens": 9,
+  "data": "2026-12-16",
+  "numero": 113,
+  "assunto": "Daily Brief - 16/12 - Início da escala 5x2 e volatilidade tech",
+  "abertura": "O dia marca a entrada em vigor da jornada **5x2** no Brasil e novas oscilações no setor de tecnologia em Wall Street. Além disso, a cúpula do G20 se encerrou com divisões diplomáticas, enquanto o governo americano acena com flexibilização no envio de chips à China.",
+  "itens": 12,
   "secoes": [
    {
     "titulo": "Brasil",
-    "itens": 3
+    "itens": 4
    },
    {
     "titulo": "Global",
-    "itens": 1
+    "itens": 3
    },
    {
     "titulo": "Mundo",
@@ -48,68 +48,68 @@
   {
    "nome": "Ibovespa",
    "grupo": "brasil",
-   "valor": "163.550",
-   "variacao_pct": -0.98
+   "valor": "162.466",
+   "variacao_pct": -1.64
   },
   {
    "nome": "Dolar (USD/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 5,7686",
-   "variacao_pct": 0.43
+   "valor": "R$ 5,7897",
+   "variacao_pct": 0.35
   },
   {
    "nome": "Euro (EUR/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 6,1949",
-   "variacao_pct": 0.05
+   "valor": "R$ 6,2066",
+   "variacao_pct": 0.24
   },
   {
    "nome": "S&P 500",
    "grupo": "global",
-   "valor": "6.984,58",
-   "variacao_pct": -1.15
+   "valor": "6.893,46",
+   "variacao_pct": -2.44
   },
   {
    "nome": "Nasdaq",
    "grupo": "global",
-   "valor": "23.308,75",
-   "variacao_pct": -1.18
+   "valor": "23.106,43",
+   "variacao_pct": -2.04
   },
   {
    "nome": "Treasury 10a",
    "grupo": "global",
-   "valor": "4,859%",
-   "variacao_pct": -0.49
+   "valor": "4,839%",
+   "variacao_pct": -0.9
   },
   {
    "nome": "Dolar (DXY)",
    "grupo": "global",
-   "valor": "105,96",
-   "variacao_pct": 0.04
+   "valor": "106,19",
+   "variacao_pct": 0.26
   },
   {
    "nome": "Petroleo WTI",
    "grupo": "commodity",
-   "valor": "US$ 76,91",
-   "variacao_pct": -0.79
+   "valor": "US$ 76,47",
+   "variacao_pct": 0.51
   },
   {
    "nome": "Ouro",
    "grupo": "commodity",
-   "valor": "US$ 3.728,40",
-   "variacao_pct": 1.05
+   "valor": "US$ 3.688,20",
+   "variacao_pct": -1.33
   },
   {
    "nome": "Bitcoin",
    "grupo": "cripto",
-   "valor": "US$ 45.069",
-   "variacao_pct": -3.85
+   "valor": "US$ 43.969",
+   "variacao_pct": -2.46
   },
   {
    "nome": "Ethereum",
    "grupo": "cripto",
-   "valor": "US$ 1.379,42",
-   "variacao_pct": -5.41
+   "valor": "US$ 1.370,43",
+   "variacao_pct": -0.65
   },
   {
    "nome": "Selic (meta)",
@@ -125,27 +125,27 @@
   }
  ],
  "secoes": {
-  "brasil": 372,
-  "global": 301,
-  "mundo": 263,
-  "tech": 352
+  "brasil": 376,
+  "global": 304,
+  "mundo": 265,
+  "tech": 355
  },
  "fontes": [
   {
    "nome": "G1 Economia",
-   "citacoes": 206
+   "citacoes": 210
   },
   {
    "nome": "Financial Times",
-   "citacoes": 195
+   "citacoes": 197
   },
   {
    "nome": "TechCrunch",
-   "citacoes": 188
+   "citacoes": 189
   },
   {
    "nome": "CNBC World",
-   "citacoes": 137
+   "citacoes": 139
   },
   {
    "nome": "CNBC",
@@ -153,19 +153,19 @@
   },
   {
    "nome": "The Verge",
-   "citacoes": 121
+   "citacoes": 122
   },
   {
    "nome": "InfoMoney",
-   "citacoes": 120
+   "citacoes": 121
   },
   {
    "nome": "BBC World",
-   "citacoes": 119
+   "citacoes": 120
   },
   {
    "nome": "CNBC Top News",
-   "citacoes": 115
+   "citacoes": 117
   },
   {
    "nome": "WSJ Markets",
@@ -195,7 +195,7 @@
   },
   {
    "nome": "Apollo Global Management",
-   "edicoes": 42
+   "edicoes": 43
   },
   {
    "nome": "Apollo",
@@ -219,7 +219,7 @@
   },
   {
    "nome": "GaryVee",
-   "edicoes": 8
+   "edicoes": 9
   },
   {
    "nome": "Era de Ouro",
@@ -1888,6 +1888,19 @@
    "newsletters": 2,
    "destinatarios": 23,
    "curado_por": "gemini"
+  },
+  {
+   "data": "2026-12-16",
+   "itens": 12,
+   "secoes": {
+    "brasil": 4,
+    "global": 3,
+    "mundo": 2,
+    "tech": 3
+   },
+   "newsletters": 2,
+   "destinatarios": 23,
+   "curado_por": "gemini"
   }
  ],
  "edicoes": [
@@ -2562,6 +2575,12 @@
    "assunto": "Daily Brief - 15/12 - Wall Street corta projeções e EUA fecham acordos no G20",
    "itens": 9,
    "arquivo": "edicoes/2026-12-15.html"
+  },
+  {
+   "data": "2026-12-16",
+   "assunto": "Daily Brief - 16/12 - Início da escala 5x2 e volatilidade tech",
+   "itens": 12,
+   "arquivo": "edicoes/2026-12-16.html"
   }
  ]
 }
