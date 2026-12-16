@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T07:34:09-03:00",
+ "gerado_em": "2026-12-16T01:43:31-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
   "edicoes": 112,
@@ -11,11 +11,11 @@
   "sequencia": 112
  },
  "hoje": {
-  "data": "2026-12-15",
-  "entregue": true,
+  "data": "2026-12-16",
+  "entregue": false,
   "aviso_de_falha": false,
-  "destinatarios": 23,
-  "hora": "07:34",
+  "destinatarios": null,
+  "hora": "07:33",
   "curado_por": "gemini"
  },
  "ultima_edicao": {
