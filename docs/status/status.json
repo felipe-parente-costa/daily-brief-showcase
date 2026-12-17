@@ -1,45 +1,45 @@
 {
- "gerado_em": "2026-12-17T07:33:43-03:00",
+ "gerado_em": "2026-12-17T09:02:41-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
-  "edicoes": 113,
-  "itens_curados": 1300,
+  "edicoes": 114,
+  "itens_curados": 1319,
   "feeds": 16,
   "indicadores": 13,
   "janela_horas": 30,
   "leitores": 23,
-  "sequencia": 113
+  "sequencia": 114
  },
  "hoje": {
   "data": "2026-12-17",
-  "entregue": false,
+  "entregue": true,
   "aviso_de_falha": true,
-  "destinatarios": null,
-  "hora": "07:29",
-  "curado_por": "gemini"
+  "destinatarios": 23,
+  "hora": "09:02",
+  "curado_por": "manual"
  },
  "ultima_edicao": {
-  "data": "2026-12-16",
-  "numero": 113,
-  "assunto": "Daily Brief - 16/12 - Início da escala 5x2 e volatilidade tech",
-  "abertura": "O dia marca a entrada em vigor da jornada **5x2** no Brasil e novas oscilações no setor de tecnologia em Wall Street. Além disso, a cúpula do G20 se encerrou com divisões diplomáticas, enquanto o governo americano acena com flexibilização no envio de chips à China.",
-  "itens": 12,
+  "data": "2026-12-17",
+  "numero": 114,
+  "assunto": "Daily Brief - 17/12 - Bolsa americana e financiamento da IA",
+  "abertura": "Wall Street ensaia recuperação, mas o S&P 500 caminha para cair nos quatro últimos meses do ano, algo que não acontece desde **1941**. O financiamento da infraestrutura de IA virou preocupação do próprio Fed, e BCE e Banco da Inglaterra decidem juros hoje.",
+  "itens": 19,
   "secoes": [
    {
     "titulo": "Brasil",
-    "itens": 4
+    "itens": 5
    },
    {
     "titulo": "Global",
-    "itens": 3
+    "itens": 5
    },
    {
     "titulo": "Mundo",
-    "itens": 2
+    "itens": 4
    },
    {
     "titulo": "Tech e Cripto",
-    "itens": 3
+    "itens": 5
    }
   ],
   "newsletters": 2
@@ -48,68 +48,68 @@
   {
    "nome": "Ibovespa",
    "grupo": "brasil",
-   "valor": "162.466",
-   "variacao_pct": -1.64
+   "valor": "163.610",
+   "variacao_pct": 0.7
   },
   {
    "nome": "Dolar (USD/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 5,7897",
-   "variacao_pct": 0.35
+   "valor": "R$ 5,7400",
+   "variacao_pct": -0.71
   },
   {
    "nome": "Euro (EUR/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 6,2066",
-   "variacao_pct": 0.24
+   "valor": "R$ 6,1626",
+   "variacao_pct": -0.84
   },
   {
    "nome": "S&P 500",
    "grupo": "global",
-   "valor": "6.893,46",
-   "variacao_pct": -2.44
+   "valor": "6.974,08",
+   "variacao_pct": 1.17
   },
   {
    "nome": "Nasdaq",
    "grupo": "global",
-   "valor": "23.106,43",
-   "variacao_pct": -2.04
+   "valor": "23.448,50",
+   "variacao_pct": 1.48
   },
   {
    "nome": "Treasury 10a",
    "grupo": "global",
-   "valor": "4,839%",
-   "variacao_pct": -0.9
+   "valor": "4,895%",
+   "variacao_pct": 1.16
   },
   {
    "nome": "Dolar (DXY)",
    "grupo": "global",
-   "valor": "106,19",
-   "variacao_pct": 0.26
+   "valor": "106,26",
+   "variacao_pct": -0.34
   },
   {
    "nome": "Petroleo WTI",
    "grupo": "commodity",
-   "valor": "US$ 76,47",
-   "variacao_pct": 0.51
+   "valor": "US$ 80,03",
+   "variacao_pct": 2.16
   },
   {
    "nome": "Ouro",
    "grupo": "commodity",
-   "valor": "US$ 3.688,20",
-   "variacao_pct": -1.33
+   "valor": "US$ 3.700,40",
+   "variacao_pct": 1.69
   },
   {
    "nome": "Bitcoin",
    "grupo": "cripto",
-   "valor": "US$ 43.969",
-   "variacao_pct": -2.46
+   "valor": "US$ 45.712",
+   "variacao_pct": 4.16
   },
   {
    "nome": "Ethereum",
    "grupo": "cripto",
-   "valor": "US$ 1.370,43",
-   "variacao_pct": -0.65
+   "valor": "US$ 1.432,96",
+   "variacao_pct": 4.43
   },
   {
    "nome": "Selic (meta)",
@@ -125,23 +125,23 @@
   }
  ],
  "secoes": {
-  "brasil": 376,
-  "global": 304,
-  "mundo": 265,
-  "tech": 355
+  "brasil": 381,
+  "global": 309,
+  "mundo": 269,
+  "tech": 360
  },
  "fontes": [
   {
    "nome": "G1 Economia",
-   "citacoes": 210
+   "citacoes": 215
   },
   {
    "nome": "Financial Times",
-   "citacoes": 197
+   "citacoes": 201
   },
   {
    "nome": "TechCrunch",
-   "citacoes": 189
+   "citacoes": 190
   },
   {
    "nome": "CNBC World",
@@ -153,31 +153,31 @@
   },
   {
    "nome": "The Verge",
-   "citacoes": 122
+   "citacoes": 124
   },
   {
    "nome": "InfoMoney",
-   "citacoes": 121
-  },
-  {
-   "nome": "BBC World",
-   "citacoes": 120
+   "citacoes": 123
   },
   {
    "nome": "CNBC Top News",
-   "citacoes": 117
+   "citacoes": 123
+  },
+  {
+   "nome": "BBC World",
+   "citacoes": 122
   },
   {
    "nome": "WSJ Markets",
-   "citacoes": 90
+   "citacoes": 92
   },
   {
    "nome": "Brazil Journal",
-   "citacoes": 80
+   "citacoes": 81
   },
   {
    "nome": "NeoFeed",
-   "citacoes": 78
+   "citacoes": 80
   },
   {
    "nome": "G1",
@@ -206,15 +206,15 @@
    "edicoes": 17
   },
   {
+   "nome": "Bain & Company",
+   "edicoes": 15
+  },
+  {
    "nome": "Torsten Slok",
    "edicoes": 14
   },
   {
    "nome": "CompoundLetter",
-   "edicoes": 14
-  },
-  {
-   "nome": "Bain & Company",
    "edicoes": 14
   },
   {
@@ -1901,6 +1901,19 @@
    "newsletters": 2,
    "destinatarios": 23,
    "curado_por": "gemini"
+  },
+  {
+   "data": "2026-12-17",
+   "itens": 19,
+   "secoes": {
+    "brasil": 5,
+    "global": 5,
+    "mundo": 4,
+    "tech": 5
+   },
+   "newsletters": 2,
+   "destinatarios": 23,
+   "curado_por": "manual"
   }
  ],
  "edicoes": [
@@ -2581,6 +2594,12 @@
    "assunto": "Daily Brief - 16/12 - Início da escala 5x2 e volatilidade tech",
    "itens": 12,
    "arquivo": "edicoes/2026-12-16.html"
+  },
+  {
+   "data": "2026-12-17",
+   "assunto": "Daily Brief - 17/12 - Bolsa americana e financiamento da IA",
+   "itens": 19,
+   "arquivo": "edicoes/2026-12-17.html"
   }
  ]
 }
