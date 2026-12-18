@@ -1,29 +1,29 @@
 {
- "gerado_em": "2026-12-18T07:33:07-03:00",
+ "gerado_em": "2026-12-18T09:20:03-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
-  "edicoes": 114,
-  "itens_curados": 1319,
+  "edicoes": 115,
+  "itens_curados": 1339,
   "feeds": 16,
   "indicadores": 13,
   "janela_horas": 30,
   "leitores": 23,
-  "sequencia": 114
+  "sequencia": 115
  },
  "hoje": {
   "data": "2026-12-18",
-  "entregue": false,
+  "entregue": true,
   "aviso_de_falha": true,
-  "destinatarios": null,
-  "hora": "09:02",
+  "destinatarios": 23,
+  "hora": "09:20",
   "curado_por": "manual"
  },
  "ultima_edicao": {
-  "data": "2026-12-17",
-  "numero": 114,
-  "assunto": "Daily Brief - 17/12 - Bolsa americana e financiamento da IA",
-  "abertura": "Wall Street ensaia recuperação, mas o S&P 500 caminha para cair nos quatro últimos meses do ano, algo que não acontece desde **1941**. O financiamento da infraestrutura de IA virou preocupação do próprio Fed, e BCE e Banco da Inglaterra decidem juros hoje.",
-  "itens": 19,
+  "data": "2026-12-18",
+  "numero": 115,
+  "assunto": "Daily Brief - 18/12 - Micron esfria IA e Japão sobe juros",
+  "abertura": "A projeção da Micron devolveu ao mercado a dúvida sobre o pico do ciclo de IA, um dia depois da forte alta das bolsas americanas, e o Banco do Japão subiu os juros pela terceira vez no ano. Aqui, o governo admite fechar 2026 com déficit de até **R$ 60 bilhões** e o Banco Central não descarta recessão.",
+  "itens": 20,
   "secoes": [
    {
     "titulo": "Brasil",
@@ -35,81 +35,81 @@
    },
    {
     "titulo": "Mundo",
-    "itens": 4
+    "itens": 5
    },
    {
     "titulo": "Tech e Cripto",
     "itens": 5
    }
   ],
-  "newsletters": 2
+  "newsletters": 1
  },
  "mercado": [
   {
    "nome": "Ibovespa",
    "grupo": "brasil",
-   "valor": "163.610",
-   "variacao_pct": 0.7
+   "valor": "165.026",
+   "variacao_pct": 0.87
   },
   {
    "nome": "Dolar (USD/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 5,7400",
-   "variacao_pct": -0.71
+   "valor": "R$ 5,6787",
+   "variacao_pct": -1.42
   },
   {
    "nome": "Euro (EUR/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 6,1626",
-   "variacao_pct": -0.84
+   "valor": "R$ 6,0839",
+   "variacao_pct": -0.95
   },
   {
    "nome": "S&P 500",
    "grupo": "global",
-   "valor": "6.974,08",
-   "variacao_pct": 1.17
+   "valor": "7.196,60",
+   "variacao_pct": 3.19
   },
   {
    "nome": "Nasdaq",
    "grupo": "global",
-   "valor": "23.448,50",
-   "variacao_pct": 1.48
+   "valor": "24.420,18",
+   "variacao_pct": 4.14
   },
   {
    "nome": "Treasury 10a",
    "grupo": "global",
-   "valor": "4,895%",
-   "variacao_pct": 1.16
+   "valor": "4,971%",
+   "variacao_pct": 1.55
   },
   {
    "nome": "Dolar (DXY)",
    "grupo": "global",
-   "valor": "106,26",
-   "variacao_pct": -0.34
+   "valor": "106,11",
+   "variacao_pct": 0.06
   },
   {
    "nome": "Petroleo WTI",
    "grupo": "commodity",
-   "valor": "US$ 80,03",
-   "variacao_pct": 2.16
+   "valor": "US$ 80,09",
+   "variacao_pct": -1.74
   },
   {
    "nome": "Ouro",
    "grupo": "commodity",
-   "valor": "US$ 3.700,40",
-   "variacao_pct": 1.69
+   "valor": "US$ 3.671,60",
+   "variacao_pct": -1.69
   },
   {
    "nome": "Bitcoin",
    "grupo": "cripto",
-   "valor": "US$ 45.712",
-   "variacao_pct": 4.16
+   "valor": "US$ 44.503",
+   "variacao_pct": -2.7
   },
   {
    "nome": "Ethereum",
    "grupo": "cripto",
-   "valor": "US$ 1.432,96",
-   "variacao_pct": 4.43
+   "valor": "US$ 1.440,40",
+   "variacao_pct": 0.01
   },
   {
    "nome": "Selic (meta)",
@@ -125,34 +125,42 @@
   }
  ],
  "secoes": {
-  "brasil": 381,
-  "global": 309,
-  "mundo": 269,
-  "tech": 360
+  "brasil": 386,
+  "global": 314,
+  "mundo": 274,
+  "tech": 365
  },
  "fontes": [
   {
    "nome": "G1 Economia",
-   "citacoes": 215
+   "citacoes": 220
   },
   {
    "nome": "Financial Times",
-   "citacoes": 201
+   "citacoes": 204
   },
   {
    "nome": "TechCrunch",
-   "citacoes": 190
+   "citacoes": 192
   },
   {
    "nome": "CNBC World",
-   "citacoes": 139
+   "citacoes": 140
   },
   {
    "nome": "CNBC",
    "citacoes": 136
   },
   {
+   "nome": "CNBC Top News",
+   "citacoes": 130
+  },
+  {
    "nome": "The Verge",
+   "citacoes": 125
+  },
+  {
+   "nome": "BBC World",
    "citacoes": 124
   },
   {
@@ -160,24 +168,16 @@
    "citacoes": 123
   },
   {
-   "nome": "CNBC Top News",
-   "citacoes": 123
-  },
-  {
-   "nome": "BBC World",
-   "citacoes": 122
-  },
-  {
    "nome": "WSJ Markets",
-   "citacoes": 92
+   "citacoes": 94
+  },
+  {
+   "nome": "NeoFeed",
+   "citacoes": 81
   },
   {
    "nome": "Brazil Journal",
    "citacoes": 81
-  },
-  {
-   "nome": "NeoFeed",
-   "citacoes": 80
   },
   {
    "nome": "G1",
@@ -185,7 +185,7 @@
   },
   {
    "nome": "MarketWatch",
-   "citacoes": 37
+   "citacoes": 40
   }
  ],
  "newsletters": [
@@ -1914,6 +1914,19 @@
    "newsletters": 2,
    "destinatarios": 23,
    "curado_por": "manual"
+  },
+  {
+   "data": "2026-12-18",
+   "itens": 20,
+   "secoes": {
+    "brasil": 5,
+    "global": 5,
+    "mundo": 5,
+    "tech": 5
+   },
+   "newsletters": 1,
+   "destinatarios": 23,
+   "curado_por": "manual"
   }
  ],
  "edicoes": [
@@ -2600,6 +2613,12 @@
    "assunto": "Daily Brief - 17/12 - Bolsa americana e financiamento da IA",
    "itens": 19,
    "arquivo": "edicoes/2026-12-17.html"
+  },
+  {
+   "data": "2026-12-18",
+   "assunto": "Daily Brief - 18/12 - Micron esfria IA e Japão sobe juros",
+   "itens": 20,
+   "arquivo": "edicoes/2026-12-18.html"
   }
  ]
 }
