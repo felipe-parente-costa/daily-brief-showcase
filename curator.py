@@ -24,6 +24,7 @@ temas e no que descartar. Este arquivo so carrega o profile e monta o pedido.
 import json
 import os
 import re
+import threading
 import time
 from datetime import datetime
 import urllib.error
@@ -105,7 +106,27 @@ TETO_ITENS_RESERVA = 6
 # TETO_ITENS_RESERVA, precisa de um valor MENOR que ele para a segunda
 # chance existir de fato - com os dois iguais ela nunca agia.
 TETO_ITENS_SE_RECUSADO = 3
-MARCAS_TAMANHO = ("too large", "request_too_large", "entity too large", "code: 413")
+
+# Orcamento do reserva medido em CARACTERES do pedido inteiro (sistema +
+# material), porque o limite que derruba e o de tokens de entrada por minuto.
+# Entre 26/11 e 03/12 o reserva NUNCA entregou: o Groq (qwen) tem ITPM de
+# 7.000 e o pedido chegava a 12.434 tokens mesmo com 3 itens por secao. O
+# corte so mexia nas noticias - o grosso eram as newsletters (ate 6.000
+# caracteres cada) e o JSON indentado. Nesse modelo, portugues com links
+# rende ~2,4 caracteres por token (12.434 tokens para ~30.000 caracteres),
+# entao 15.000 caracteres ficam perto de 6.200 tokens, abaixo dos 7.000.
+# Se o 413 voltar, o proprio erro diz "Limit X, Requested Y" e a segunda
+# chance reescala o orcamento por essa razao (_orcamento_apos_recusa).
+ORCAMENTO_RESERVA_CHARS = 15_000
+# Newsletter no reserva vira trecho: o leitor ganha mais com as noticias do
+# dia do que com o rodape de disclaimer de uma carta inteira.
+NEWSLETTERS_RESERVA_MAX = 3
+NEWSLETTER_RESERVA_CHARS = 600
+# Resumo de RSS traz cauda de boilerplate ("The post X appeared first on Y").
+RESUMO_RESERVA_CHARS = 220
+_CAUDA_RSS = re.compile(r"\s*The post .*$", re.S)
+_LIMITE_E_PEDIDO = re.compile(r"limit:?\s*(\d+),\s*requested:?\s*(\d+)", re.I)
+MARCAS_TAMANHO =("too large", "request_too_large", "entity too large", "code: 413")
 
 # Sobrecarga do lado do Google e comum e temporaria ("high demand", 500/503).
 # Numa tarefa diaria sem ninguem por perto isso nao pode derrubar a edicao:
@@ -291,6 +312,72 @@ def _material(pacote, cartas, teto=TETO_ITENS_POR_SECAO):
     return "\n".join(partes)
 
 
+def _material_enxuto(pacote, cartas, teto):
+    """Material do reserva: mesmo conteudo, sem gordura.
+
+    JSON compacto, resumo curto sem a cauda do RSS, mercado so com nome,
+    valor e variacao, e newsletters reduzidas a trechos. Os campos que o
+    modelo precisa para curar e linkar (titulo, link, fonte, secao) ficam.
+    """
+    compacto = {"ensure_ascii": False, "separators": (",", ":")}
+    itens = [
+        {
+            "titulo": i.get("titulo", ""),
+            "resumo": _CAUDA_RSS.sub("", i.get("resumo") or "")[:RESUMO_RESERVA_CHARS],
+            "link": i.get("link", ""),
+            "fonte": i.get("fonte", ""),
+            "secao": i.get("secao", ""),
+        }
+        for i in _itens_para_o_modelo(pacote.get("itens", []), teto=teto)
+    ]
+    mercado = [
+        {k: m.get(k) for k in ("nome", "valor", "variacao_pct")}
+        for m in pacote.get("mercado", [])
+    ]
+    partes = [
+        f"DATA DE HOJE: {pacote['data']}",
+        "=== INDICADORES DE MERCADO (so contexto) ===",
+        json.dumps(mercado, **compacto),
+        f"=== NOTICIAS COLETADAS ({len(itens)} itens) ===",
+        json.dumps(itens, **compacto),
+    ]
+    cartas = (cartas or [])[:NEWSLETTERS_RESERVA_MAX]
+    if cartas:
+        partes.append(f"=== NEWSLETTERS DO DIA ({len(cartas)}, so trechos) ===")
+        for carta in cartas:
+            partes += [f"--- {carta['assunto']} ({carta['remetente']}) ---",
+                       carta["corpo"][:NEWSLETTER_RESERVA_CHARS]]
+    else:
+        partes.append("=== NEWSLETTERS DO DIA === nenhuma; siga sem a secao.")
+    return "\n".join(partes)
+
+
+def _material_reserva(pacote, cartas, sistema, orcamento=ORCAMENTO_RESERVA_CHARS):
+    """O maior material enxuto que, somado ao sistema, cabe no orcamento.
+
+    Desce o teto de itens por secao de TETO_ITENS_RESERVA ate 2. Se nem 2
+    cabe, devolve o de 2 assim mesmo: um 413 no log diz mais que nada.
+    """
+    material = None
+    for teto in range(TETO_ITENS_RESERVA, 1, -1):
+        material = _material_enxuto(pacote, cartas, teto)
+        if len(sistema) + len(material) <= orcamento:
+            break
+    return material
+
+
+def _orcamento_apos_recusa(erro, orcamento):
+    """Novo orcamento depois de um 413, na proporcao que o provedor informou.
+
+    "Limit 7000, Requested 12434" -> encolhe para 7000/12434 do anterior,
+    com 15% de folga. Sem os numeros na mensagem, corta pela metade.
+    """
+    achado = _LIMITE_E_PEDIDO.search(str(erro))
+    if achado and int(achado.group(2)):
+        return int(orcamento * int(achado.group(1)) / int(achado.group(2)) * 0.85)
+    return orcamento // 2
+
+
 _ESPERA_PEDIDA = re.compile(r"try again in ([\d.]+)(ms|s)|retry in ([\d.]+)s")
 
 
@@ -368,6 +455,32 @@ def _transitorio(erro):
 
 
 def _uma_chamada_gemini(cliente, sistema, material, modelo):
+    """Chamada com teto de relogio que nao depende do SDK.
+
+    Em 03/12 uma chamada ficou 25 minutos sem voltar apesar do timeout de
+    90s no cliente, e o workflow foi cancelado aos 30 min sem chegar ao
+    reserva nem mandar o aviso de falha. A thread e daemon: se travar, fica
+    para tras sem segurar o fim do processo.
+    """
+    resultado = {}
+
+    def alvo():
+        try:
+            resultado["texto"] = _uma_chamada_gemini_sdk(cliente, sistema, material, modelo)
+        except Exception as erro:  # repassado a quem chamou, na thread principal
+            resultado["erro"] = erro
+
+    linha = threading.Thread(target=alvo, daemon=True)
+    linha.start()
+    linha.join(TIMEOUT_MS / 1000 + 15)
+    if linha.is_alive():
+        raise TimeoutError(f"{modelo} nao respondeu em {TIMEOUT_MS // 1000 + 15}s (timed out)")
+    if "erro" in resultado:
+        raise resultado["erro"]
+    return resultado.get("texto", "")
+
+
+def _uma_chamada_gemini_sdk(cliente, sistema, material, modelo):
     interacao = cliente.interactions.create(
         model=modelo,
         system_instruction=sistema,
@@ -674,6 +787,18 @@ def _tentar_provedor(provedor, sistema, material, modelo, pacote, cartas):
     except Exception as erro:
         if not _recusa_por_tamanho(erro):
             raise
+        if provedor == "openai_compat":
+            # O limite que recusa e por MINUTO, e o pedido recusado ja foi
+            # contado nele: repetir na hora estoura de novo mesmo menor.
+            orcamento = _orcamento_apos_recusa(erro, len(sistema) + len(material))
+            menor = _material_reserva(pacote, cartas, sistema, orcamento)
+            if len(menor) >= len(material):
+                raise
+            print(f"curadoria: {provedor} recusou o tamanho - repetindo com "
+                  f"{len(sistema) + len(menor)} caracteres em 61s")
+            time.sleep(61)
+            bruto = BACKENDS[provedor](sistema, menor, modelo)
+            return _conferir_resposta(bruto)
         menor = _material(pacote, cartas, teto=TETO_ITENS_SE_RECUSADO)
         if len(menor) >= len(material):
             raise
@@ -706,9 +831,7 @@ def curar(pacote, cartas, provedor=PROVEDOR, modelo=None):
     material_padrao = _material(pacote, cartas)
     material_por_provedor = {}
     if TETO_ITENS_RESERVA:
-        material_por_provedor["openai_compat"] = _material(
-            pacote, cartas, teto=TETO_ITENS_RESERVA
-        )
+        material_por_provedor["openai_compat"] = _material_reserva(pacote, cartas, sistema)
 
     texto, ultimo = None, None
     for indice, candidato in enumerate(cadeia):
