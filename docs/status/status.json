@@ -1,33 +1,37 @@
 {
- "gerado_em": "2026-12-20T13:16:19-03:00",
+ "gerado_em": "2026-12-21T07:31:15-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
-  "edicoes": 117,
-  "itens_curados": 1359,
+  "edicoes": 118,
+  "itens_curados": 1366,
   "feeds": 16,
   "indicadores": 13,
   "janela_horas": 30,
   "leitores": 23,
-  "sequencia": 117
+  "sequencia": 118
  },
  "hoje": {
-  "data": "2026-12-20",
+  "data": "2026-12-21",
   "entregue": true,
   "aviso_de_falha": false,
   "destinatarios": 23,
-  "hora": "07:25",
-  "curado_por": "gemini"
+  "hora": "07:31",
+  "curado_por": "openai_compat"
  },
  "ultima_edicao": {
-  "data": "2026-12-20",
-  "numero": 117,
-  "assunto": "Daily Brief - 20/12 - Adiamento da tributária e riscos de IA",
-  "abertura": "O governo federal e os estados acertaram a proposta para adiar a cobrança dos novos impostos da reforma tributária para **março de 2027**, dando prazo adicional de adaptação às empresas. No mercado global, a alta concentração dos fundos de previdência americanos em empresas de tecnologia amplia a dependência do setor de inteligência artificial para o próximo ano.",
-  "itens": 8,
+  "data": "2026-12-21",
+  "numero": 118,
+  "assunto": "Daily Brief - 21/12 - Guerra, chips e IA",
+  "abertura": "Ataques ucranianos paralisam o tráfego na ponte da Crimeia, enquanto o Senado dos EUA aprova novas restrições à exportação de chips. No Brasil, o dólar recua levemente e o mercado monitora a próxima leitura de inflação. **OpenAI** reporta um incidente de segurança envolvendo um modelo experimental.",
+  "itens": 7,
   "secoes": [
    {
     "titulo": "Brasil",
-    "itens": 4
+    "itens": 1
+   },
+   {
+    "titulo": "Global",
+    "itens": 1
    },
    {
     "titulo": "Mundo",
@@ -35,7 +39,7 @@
    },
    {
     "titulo": "Tech e Cripto",
-    "itens": 2
+    "itens": 3
    }
   ],
   "newsletters": 2
@@ -50,14 +54,14 @@
   {
    "nome": "Dolar (USD/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 5,6782",
-   "variacao_pct": 0.25
+   "valor": "R$ 5,6522",
+   "variacao_pct": -0.2
   },
   {
    "nome": "Euro (EUR/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 6,0359",
-   "variacao_pct": -1.74
+   "valor": "R$ 6,0549",
+   "variacao_pct": -0.28
   },
   {
    "nome": "S&P 500",
@@ -80,32 +84,32 @@
   {
    "nome": "Dolar (DXY)",
    "grupo": "global",
-   "valor": "106,44",
-   "variacao_pct": 0.37
+   "valor": "106,22",
+   "variacao_pct": -0.07
   },
   {
    "nome": "Petroleo WTI",
    "grupo": "commodity",
-   "valor": "US$ 80,69",
-   "variacao_pct": -1.01
+   "valor": "US$ 80,47",
+   "variacao_pct": -0.96
   },
   {
    "nome": "Ouro",
    "grupo": "commodity",
-   "valor": "US$ 3.677,90",
-   "variacao_pct": -1.52
+   "valor": "US$ 3.663,50",
+   "variacao_pct": -0.39
   },
   {
    "nome": "Bitcoin",
    "grupo": "cripto",
-   "valor": "US$ 46.297",
-   "variacao_pct": -1.49
+   "valor": "US$ 45.186",
+   "variacao_pct": -2.42
   },
   {
    "nome": "Ethereum",
    "grupo": "cripto",
-   "valor": "US$ 1.547,04",
-   "variacao_pct": -1.23
+   "valor": "US$ 1.492,07",
+   "variacao_pct": -3.57
   },
   {
    "nome": "Selic (meta)",
@@ -121,10 +125,10 @@
   }
  ],
  "secoes": {
-  "brasil": 394,
-  "global": 317,
-  "mundo": 279,
-  "tech": 369
+  "brasil": 395,
+  "global": 318,
+  "mundo": 281,
+  "tech": 372
  },
  "fontes": [
   {
@@ -137,11 +141,11 @@
   },
   {
    "nome": "TechCrunch",
-   "citacoes": 194
+   "citacoes": 196
   },
   {
    "nome": "CNBC World",
-   "citacoes": 143
+   "citacoes": 144
   },
   {
    "nome": "CNBC",
@@ -152,12 +156,12 @@
    "citacoes": 131
   },
   {
-   "nome": "The Verge",
-   "citacoes": 127
+   "nome": "BBC World",
+   "citacoes": 129
   },
   {
-   "nome": "BBC World",
-   "citacoes": 127
+   "nome": "The Verge",
+   "citacoes": 128
   },
   {
    "nome": "InfoMoney",
@@ -165,7 +169,7 @@
   },
   {
    "nome": "WSJ Markets",
-   "citacoes": 94
+   "citacoes": 95
   },
   {
    "nome": "Brazil Journal",
@@ -191,7 +195,7 @@
   },
   {
    "nome": "Apollo Global Management",
-   "edicoes": 45
+   "edicoes": 46
   },
   {
    "nome": "Apollo",
@@ -215,7 +219,7 @@
   },
   {
    "nome": "GaryVee",
-   "edicoes": 9
+   "edicoes": 10
   },
   {
    "nome": "Era de Ouro",
@@ -1948,6 +1952,19 @@
    "newsletters": 2,
    "destinatarios": 23,
    "curado_por": "gemini"
+  },
+  {
+   "data": "2026-12-21",
+   "itens": 7,
+   "secoes": {
+    "brasil": 1,
+    "global": 1,
+    "mundo": 2,
+    "tech": 3
+   },
+   "newsletters": 2,
+   "destinatarios": 23,
+   "curado_por": "openai_compat"
   }
  ],
  "edicoes": [
@@ -2652,6 +2669,12 @@
    "assunto": "Daily Brief - 20/12 - Adiamento da tributária e riscos de IA",
    "itens": 8,
    "arquivo": "edicoes/2026-12-20.html"
+  },
+  {
+   "data": "2026-12-21",
+   "assunto": "Daily Brief - 21/12 - Guerra, chips e IA",
+   "itens": 7,
+   "arquivo": "edicoes/2026-12-21.html"
   }
  ]
 }
