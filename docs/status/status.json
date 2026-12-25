@@ -1,29 +1,29 @@
 {
- "gerado_em": "2026-12-24T14:52:36-03:00",
+ "gerado_em": "2026-12-25T07:27:16-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
-  "edicoes": 121,
-  "itens_curados": 1394,
+  "edicoes": 122,
+  "itens_curados": 1404,
   "feeds": 16,
   "indicadores": 13,
   "janela_horas": 30,
   "leitores": 23,
-  "sequencia": 121
+  "sequencia": 122
  },
  "hoje": {
-  "data": "2026-12-24",
+  "data": "2026-12-25",
   "entregue": true,
   "aviso_de_falha": false,
   "destinatarios": 23,
-  "hora": "07:26",
+  "hora": "07:27",
   "curado_por": "gemini"
  },
  "ultima_edicao": {
-  "data": "2026-12-24",
-  "numero": 121,
-  "assunto": "Daily Brief - 24/12 - EUA e China prorrogam trégua comercial",
-  "abertura": "As atenções globais se voltam para a prorrogação da trégua comercial entre Estados Unidos e China até **10 de julho de 2027**, garantindo estabilidade às cadeias de suprimento no encerramento do ano. No Brasil, o anúncio da equipe econômica do futuro ministro Luiz Carlos Trabuco define os nomes técnicos que comandarão o Tesouro e as secretarias a partir do próximo ano.",
-  "itens": 11,
+  "data": "2026-12-25",
+  "numero": 122,
+  "assunto": "Daily Brief - 25/12 - Trégua de Natal, comércio EUA-China e demanda de energia",
+  "abertura": "O feriado de Natal traz uma **trégua temporária de 48 horas** entre Rússia e Ucrânia, enquanto Estados Unidos e China prorrogaram o acordo comercial por seis meses. No front econômico, projeções apontam um ano de 2027 desafiador para as empresas brasileiras diante de juros altos e crédito restrito.",
+  "itens": 10,
   "secoes": [
    {
     "titulo": "Brasil",
@@ -35,7 +35,7 @@
    },
    {
     "titulo": "Mundo",
-    "itens": 2
+    "itens": 1
    },
    {
     "titulo": "Tech e Cripto",
@@ -54,62 +54,62 @@
   {
    "nome": "Dolar (USD/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 5,6512",
-   "variacao_pct": -0.12
+   "valor": "R$ 5,6420",
+   "variacao_pct": -0.06
   },
   {
    "nome": "Euro (EUR/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 6,0344",
-   "variacao_pct": -0.25
+   "valor": "R$ 6,0431",
+   "variacao_pct": 0.38
   },
   {
    "nome": "S&P 500",
    "grupo": "global",
-   "valor": "7.378,44",
-   "variacao_pct": 0.82
+   "valor": "7.430,93",
+   "variacao_pct": 0.71
   },
   {
    "nome": "Nasdaq",
    "grupo": "global",
-   "valor": "25.028,96",
-   "variacao_pct": 1.14
+   "valor": "25.187,15",
+   "variacao_pct": 0.63
   },
   {
    "nome": "Treasury 10a",
    "grupo": "global",
    "valor": "5,028%",
-   "variacao_pct": 0.34
+   "variacao_pct": 0.0
   },
   {
    "nome": "Dolar (DXY)",
    "grupo": "global",
-   "valor": "106,30",
-   "variacao_pct": -0.07
+   "valor": "106,06",
+   "variacao_pct": -0.29
   },
   {
    "nome": "Petroleo WTI",
    "grupo": "commodity",
-   "valor": "US$ 80,80",
-   "variacao_pct": -0.6
+   "valor": "US$ 80,93",
+   "variacao_pct": -0.44
   },
   {
    "nome": "Ouro",
    "grupo": "commodity",
-   "valor": "US$ 3.667,20",
-   "variacao_pct": 1.34
+   "valor": "US$ 3.646,70",
+   "variacao_pct": 0.78
   },
   {
    "nome": "Bitcoin",
    "grupo": "cripto",
-   "valor": "US$ 48.129",
-   "variacao_pct": 1.83
+   "valor": "US$ 50.370",
+   "variacao_pct": 4.66
   },
   {
    "nome": "Ethereum",
    "grupo": "cripto",
-   "valor": "US$ 1.564,89",
-   "variacao_pct": 3.04
+   "valor": "US$ 1.597,84",
+   "variacao_pct": 2.09
   },
   {
    "nome": "Selic (meta)",
@@ -125,23 +125,23 @@
   }
  ],
  "secoes": {
-  "brasil": 404,
-  "global": 324,
-  "mundo": 286,
-  "tech": 380
+  "brasil": 407,
+  "global": 327,
+  "mundo": 287,
+  "tech": 383
  },
  "fontes": [
   {
    "nome": "G1 Economia",
-   "citacoes": 232
+   "citacoes": 233
   },
   {
    "nome": "Financial Times",
-   "citacoes": 207
+   "citacoes": 209
   },
   {
    "nome": "TechCrunch",
-   "citacoes": 199
+   "citacoes": 202
   },
   {
    "nome": "CNBC World",
@@ -152,12 +152,12 @@
    "citacoes": 136
   },
   {
-   "nome": "BBC World",
-   "citacoes": 133
+   "nome": "The Verge",
+   "citacoes": 134
   },
   {
-   "nome": "The Verge",
-   "citacoes": 132
+   "nome": "BBC World",
+   "citacoes": 134
   },
   {
    "nome": "CNBC Top News",
@@ -165,7 +165,7 @@
   },
   {
    "nome": "InfoMoney",
-   "citacoes": 126
+   "citacoes": 128
   },
   {
    "nome": "WSJ Markets",
@@ -195,7 +195,7 @@
   },
   {
    "nome": "Apollo Global Management",
-   "edicoes": 48
+   "edicoes": 49
   },
   {
    "nome": "Apollo",
@@ -2004,6 +2004,19 @@
    "newsletters": 1,
    "destinatarios": 23,
    "curado_por": "gemini"
+  },
+  {
+   "data": "2026-12-25",
+   "itens": 10,
+   "secoes": {
+    "brasil": 3,
+    "global": 3,
+    "mundo": 1,
+    "tech": 3
+   },
+   "newsletters": 1,
+   "destinatarios": 23,
+   "curado_por": "gemini"
   }
  ],
  "edicoes": [
@@ -2732,6 +2745,12 @@
    "assunto": "Daily Brief - 24/12 - EUA e China prorrogam trégua comercial",
    "itens": 11,
    "arquivo": "edicoes/2026-12-24.html"
+  },
+  {
+   "data": "2026-12-25",
+   "assunto": "Daily Brief - 25/12 - Trégua de Natal, comércio EUA-China e demanda de energia",
+   "itens": 10,
+   "arquivo": "edicoes/2026-12-25.html"
   }
  ]
 }
