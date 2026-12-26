@@ -2,37 +2,39 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Daily Brief</title>
-<meta name="description" content="Resumo diário por email: mercado, notícias e as newsletters que você assina. Chega às 07h, todo dia, sem custo.">
+<meta name="description" content="Resumo diário por email: mercado, notícias e as newsletters que você assina. Chega todo dia, por volta das 07h20, sem custo.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Daily Brief">
-<meta property="og:description" content="Resumo diário por email: mercado, notícias e as newsletters que você assina. Chega às 07h, todo dia, sem custo.">
+<meta property="og:description" content="Resumo diário por email: mercado, notícias e as newsletters que você assina. Chega todo dia, por volta das 07h20, sem custo.">
 <meta property="og:url" content="https://felipe-parente-costa.github.io/daily-brief-showcase/">
 <meta property="og:image" content="https://felipe-parente-costa.github.io/daily-brief-showcase/img/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Daily Brief">
-<meta name="twitter:description" content="Resumo diário por email: mercado, notícias e as newsletters que você assina. Chega às 07h, todo dia, sem custo.">
+<meta name="twitter:description" content="Resumo diário por email: mercado, notícias e as newsletters que você assina. Chega todo dia, por volta das 07h20, sem custo.">
 <meta name="twitter:image" content="https://felipe-parente-costa.github.io/daily-brief-showcase/img/og-card.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 
 <style>
+  /* Mesma paleta do tema claro da pagina de status (site/estilo.css). */
   :root {
-    --ink: #0c1622;
-    --surface: #142236;
-    --surface-2: #1a2c44;
-    --line: rgba(233, 240, 248, 0.09);
-    --line-strong: rgba(233, 240, 248, 0.16);
-    --text: #eef2f8;
-    --text-soft: #a9b8ca;
-    --text-faint: #6f8098;
-    --amber: #e6ad4d;
-    --amber-soft: #f0c274;
-    --teal: #5fb3a3;
-    --up: #6cbf7a;
-    --down: #e08a7d;
+    color-scheme: light;
+    --ink: #f4efe9;
+    --surface: #fbf8f4;
+    --surface-2: #ffffff;
+    --line: #ddd3c9;
+    --line-strong: #c3b6aa;
+    --text: #1b1c2a;
+    --text-soft: #5b5a6b;
+    --text-faint: #6a6876;
+    --amber: #a8541f;
+    --amber-soft: #8a4416;
+    --teal: #0f7a4d;
+    --up: #0f7a4d;
+    --down: #be3a24;
   }
 
   * { box-sizing: border-box; }
@@ -42,8 +44,8 @@
   body {
     background: var(--ink);
     background-image:
-      radial-gradient(ellipse 900px 500px at 18% -10%, rgba(230,173,77,0.10), transparent 60%),
-      radial-gradient(ellipse 700px 500px at 100% 10%, rgba(95,179,163,0.07), transparent 60%);
+      radial-gradient(ellipse 900px 500px at 18% -10%, rgba(168,84,31,0.08), transparent 60%),
+      radial-gradient(ellipse 700px 500px at 100% 10%, rgba(27,28,42,0.04), transparent 60%);
     color: var(--text);
     font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
     margin: 0;
@@ -72,7 +74,7 @@
   .kicker .dot {
     width: 6px; height: 6px; border-radius: 50%;
     background: var(--amber);
-    box-shadow: 0 0 0 3px rgba(230,173,77,0.18);
+    box-shadow: 0 0 0 3px rgba(168,84,31,0.18);
   }
 
   h1 {
@@ -202,7 +204,7 @@
 
   button {
     background: var(--amber);
-    color: #241705;
+    color: #fbf8f4;
     border: none;
     border-radius: 5px;
     font-family: "IBM Plex Sans", sans-serif;
@@ -237,8 +239,8 @@
     gap: 9px;
   }
   .estado.mostrar { display: flex; }
-  .estado.ok { background: rgba(108,191,122,0.1); border: 1px solid rgba(108,191,122,0.28); color: var(--up); }
-  .estado.erro { background: rgba(224,138,125,0.1); border: 1px solid rgba(224,138,125,0.28); color: var(--down); }
+  .estado.ok { background: rgba(15,122,77,0.08); border: 1px solid rgba(15,122,77,0.28); color: var(--up); }
+  .estado.erro { background: rgba(190,58,36,0.08); border: 1px solid rgba(190,58,36,0.28); color: var(--down); }
 
   /* ---------------- o que vem ---------------- */
   .secoes {
@@ -312,7 +314,7 @@
 
 <div class="wrap">
 
-  <div class="kicker"><span class="dot"></span>07:07 · todo dia, sem exceção</div>
+  <div class="kicker"><span class="dot"></span>07:20 · todo dia, sem exceção</div>
 
   <h1>As notícias que <em>importam</em>,<br>antes da sua primeira reunião.</h1>
 
@@ -322,7 +324,7 @@
   </p>
 
   <div class="ticker aparece">
-    <div class="ticker-head"><span>mercado de hoje</span><b>26/08</b></div>
+    <div class="ticker-head"><span>exemplo de edição</span><b>26/08</b></div>
     <div class="ticker-row">
       <span class="nome">Ibovespa</span>
       <span class="valor">175.142</span>
@@ -350,7 +352,7 @@
       <input type="email" id="campo-email" placeholder="seu@email.com" required>
       <button type="submit" id="botao-enviar">Inscrever</button>
     </form>
-    <p class="microcopy">Sem spam. Um email por dia, às 07h. Cancele quando quiser.</p>
+    <p class="microcopy">Sem spam. Um email por dia, por volta das 07h20. Cancele quando quiser.</p>
     <div class="estado" id="estado-msg"></div>
   </div>
 
@@ -441,7 +443,7 @@
     envio.remove();
 
     setTimeout(function () {
-      mostrarEstado("ok", "Inscrito! O primeiro email chega no próximo dia útil, às 07h.");
+      mostrarEstado("ok", "Inscrito! O primeiro email chega na próxima manhã, por volta das 07h20.");
       botao.disabled = false;
       botao.textContent = "Inscrever";
       campo.value = "";
