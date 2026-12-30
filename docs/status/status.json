@@ -1,111 +1,115 @@
 {
- "gerado_em": "2026-12-29T15:59:25-03:00",
+ "gerado_em": "2026-12-30T07:29:20-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
-  "edicoes": 126,
-  "itens_curados": 1440,
+  "edicoes": 127,
+  "itens_curados": 1451,
   "feeds": 16,
   "indicadores": 13,
   "janela_horas": 30,
   "leitores": 23,
-  "sequencia": 126
+  "sequencia": 127
  },
  "hoje": {
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "entregue": true,
   "aviso_de_falha": false,
   "destinatarios": 23,
-  "hora": "07:31",
-  "curado_por": "openai_compat"
+  "hora": "07:29",
+  "curado_por": "gemini"
  },
  "ultima_edicao": {
-  "data": "2026-12-29",
-  "numero": 126,
-  "assunto": "Daily Brief - 29/12 - Ataques EUA e juros globais",
-  "abertura": "Trump confirmou **ataques a Cuba**, citando ameaça direta, enquanto o mercado reage à incerteza macro. Na tech, Cingapura processa criminalmente a Megaspeed por transferências ilegais de chips da Nvidia.",
-  "itens": 4,
+  "data": "2026-12-30",
+  "numero": 127,
+  "assunto": "Daily Brief - 30/12 - Troca no BB e tensões com Cuba",
+  "abertura": "O ano se encerra com atenção voltada à sucessão no comando do Banco do Brasil e aos desdobramentos diplomáticos dos ataques dos EUA a Cuba. No mercado internacional, o dólar operou em alta diante da cautela com a trajetória dos juros americanos e do aumento das incertezas globais.",
+  "itens": 11,
   "secoes": [
    {
+    "titulo": "Brasil",
+    "itens": 3
+   },
+   {
     "titulo": "Global",
-    "itens": 2
+    "itens": 3
    },
    {
     "titulo": "Mundo",
-    "itens": 1
+    "itens": 3
    },
    {
     "titulo": "Tech e Cripto",
-    "itens": 1
+    "itens": 2
    }
   ],
-  "newsletters": 3
+  "newsletters": 2
  },
  "mercado": [
   {
    "nome": "Ibovespa",
    "grupo": "brasil",
-   "valor": "166.997",
-   "variacao_pct": 0.01
+   "valor": "168.225",
+   "variacao_pct": 0.74
   },
   {
    "nome": "Dolar (USD/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 5,6796",
-   "variacao_pct": 0.58
+   "valor": "R$ 5,6537",
+   "variacao_pct": -0.41
   },
   {
    "nome": "Euro (EUR/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 6,0599",
-   "variacao_pct": 0.29
+   "valor": "R$ 6,0078",
+   "variacao_pct": -0.75
   },
   {
    "nome": "S&P 500",
    "grupo": "global",
-   "valor": "7.418,97",
-   "variacao_pct": -0.16
+   "valor": "7.393,40",
+   "variacao_pct": -0.34
   },
   {
    "nome": "Nasdaq",
    "grupo": "global",
-   "valor": "25.090,63",
-   "variacao_pct": -0.38
+   "valor": "24.936,33",
+   "variacao_pct": -0.61
   },
   {
    "nome": "Treasury 10a",
    "grupo": "global",
-   "valor": "5,036%",
-   "variacao_pct": 0.16
+   "valor": "5,064%",
+   "variacao_pct": 0.56
   },
   {
    "nome": "Dolar (DXY)",
    "grupo": "global",
-   "valor": "106,40",
-   "variacao_pct": -0.0
+   "valor": "106,92",
+   "variacao_pct": 0.1
   },
   {
    "nome": "Petroleo WTI",
    "grupo": "commodity",
-   "valor": "US$ 80,98",
-   "variacao_pct": 1.36
+   "valor": "US$ 77,28",
+   "variacao_pct": -2.09
   },
   {
    "nome": "Ouro",
    "grupo": "commodity",
-   "valor": "US$ 3.620,40",
-   "variacao_pct": 0.48
+   "valor": "US$ 3.561,40",
+   "variacao_pct": -0.08
   },
   {
    "nome": "Bitcoin",
    "grupo": "cripto",
-   "valor": "US$ 48.571",
-   "variacao_pct": 0.6
+   "valor": "US$ 48.613",
+   "variacao_pct": 0.13
   },
   {
    "nome": "Ethereum",
    "grupo": "cripto",
-   "valor": "US$ 1.556,27",
-   "variacao_pct": 1.39
+   "valor": "US$ 1.573,94",
+   "variacao_pct": 1.15
   },
   {
    "nome": "Selic (meta)",
@@ -121,19 +125,19 @@
   }
  ],
  "secoes": {
-  "brasil": 418,
-  "global": 337,
-  "mundo": 293,
-  "tech": 392
+  "brasil": 421,
+  "global": 340,
+  "mundo": 296,
+  "tech": 394
  },
  "fontes": [
   {
    "nome": "G1 Economia",
-   "citacoes": 240
+   "citacoes": 241
   },
   {
    "nome": "Financial Times",
-   "citacoes": 216
+   "citacoes": 218
   },
   {
    "nome": "TechCrunch",
@@ -141,19 +145,19 @@
   },
   {
    "nome": "CNBC World",
-   "citacoes": 152
+   "citacoes": 154
   },
   {
    "nome": "BBC World",
-   "citacoes": 138
+   "citacoes": 140
+  },
+  {
+   "nome": "InfoMoney",
+   "citacoes": 137
   },
   {
    "nome": "CNBC",
    "citacoes": 137
-  },
-  {
-   "nome": "InfoMoney",
-   "citacoes": 136
   },
   {
    "nome": "The Verge",
@@ -161,11 +165,11 @@
   },
   {
    "nome": "CNBC Top News",
-   "citacoes": 131
+   "citacoes": 134
   },
   {
    "nome": "WSJ Markets",
-   "citacoes": 98
+   "citacoes": 100
   },
   {
    "nome": "Brazil Journal",
@@ -173,7 +177,7 @@
   },
   {
    "nome": "NeoFeed",
-   "citacoes": 83
+   "citacoes": 84
   },
   {
    "nome": "G1",
@@ -191,7 +195,7 @@
   },
   {
    "nome": "Apollo Global Management",
-   "edicoes": 51
+   "edicoes": 52
   },
   {
    "nome": "Apollo",
@@ -203,7 +207,7 @@
   },
   {
    "nome": "Bain & Company",
-   "edicoes": 16
+   "edicoes": 17
   },
   {
    "nome": "Torsten Slok",
@@ -2063,6 +2067,19 @@
    "newsletters": 3,
    "destinatarios": 23,
    "curado_por": "openai_compat"
+  },
+  {
+   "data": "2026-12-30",
+   "itens": 11,
+   "secoes": {
+    "brasil": 3,
+    "global": 3,
+    "mundo": 3,
+    "tech": 2
+   },
+   "newsletters": 2,
+   "destinatarios": 23,
+   "curado_por": "gemini"
   }
  ],
  "edicoes": [
@@ -2821,6 +2838,12 @@
    "assunto": "Daily Brief - 29/12 - Ataques EUA e juros globais",
    "itens": 4,
    "arquivo": "edicoes/2026-12-29.html"
+  },
+  {
+   "data": "2026-12-30",
+   "assunto": "Daily Brief - 30/12 - Troca no BB e tensões com Cuba",
+   "itens": 11,
+   "arquivo": "edicoes/2026-12-30.html"
   }
  ]
 }
