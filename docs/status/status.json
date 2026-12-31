@@ -1,29 +1,29 @@
 {
- "gerado_em": "2026-12-30T15:38:35-03:00",
+ "gerado_em": "2026-12-31T07:28:27-03:00",
  "projeto": {
   "primeira_edicao": "2026-08-26",
-  "edicoes": 127,
-  "itens_curados": 1451,
+  "edicoes": 128,
+  "itens_curados": 1461,
   "feeds": 16,
   "indicadores": 13,
   "janela_horas": 30,
   "leitores": 23,
-  "sequencia": 127
+  "sequencia": 128
  },
  "hoje": {
-  "data": "2026-12-30",
+  "data": "2026-12-31",
   "entregue": true,
   "aviso_de_falha": false,
   "destinatarios": 23,
-  "hora": "07:29",
+  "hora": "07:28",
   "curado_por": "gemini"
  },
  "ultima_edicao": {
-  "data": "2026-12-30",
-  "numero": 127,
-  "assunto": "Daily Brief - 30/12 - Troca no BB e tensões com Cuba",
-  "abertura": "O ano se encerra com atenção voltada à sucessão no comando do Banco do Brasil e aos desdobramentos diplomáticos dos ataques dos EUA a Cuba. No mercado internacional, o dólar operou em alta diante da cautela com a trajetória dos juros americanos e do aumento das incertezas globais.",
-  "itens": 11,
+  "data": "2026-12-31",
+  "numero": 128,
+  "assunto": "Daily Brief - 31/12 - Acordo do GPA, tensão geopolítica e juros altos",
+  "abertura": "O último dia de 2026 encerra o ano com fortes tensões geopolíticas impulsionando o petróleo e elevando os juros futuros globais. No Brasil, o destaque fica para o megacordo fiscal do Grupo Pão de Açúcar, que reduz em **75,9%** seu passivo com a União.",
+  "itens": 10,
   "secoes": [
    {
     "titulo": "Brasil",
@@ -31,85 +31,73 @@
    },
    {
     "titulo": "Global",
-    "itens": 3
+    "itens": 2
    },
    {
     "titulo": "Mundo",
-    "itens": 3
+    "itens": 2
    },
    {
     "titulo": "Tech e Cripto",
-    "itens": 2
+    "itens": 3
    }
   ],
-  "newsletters": 2
+  "newsletters": 1
  },
  "mercado": [
   {
    "nome": "Ibovespa",
    "grupo": "brasil",
-   "valor": "168.225",
-   "variacao_pct": 0.74
+   "valor": "168.104",
+   "variacao_pct": -0.07
   },
   {
    "nome": "Dolar (USD/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 5,6537",
-   "variacao_pct": -0.41
+   "valor": "R$ 5,7054",
+   "variacao_pct": 0.57
   },
   {
    "nome": "Euro (EUR/BRL)",
    "grupo": "brasil",
-   "valor": "R$ 6,0078",
-   "variacao_pct": -0.75
+   "valor": "R$ 6,0472",
+   "variacao_pct": 0.38
   },
   {
    "nome": "S&P 500",
    "grupo": "global",
-   "valor": "7.393,40",
-   "variacao_pct": -0.34
+   "valor": "7.331,44",
+   "variacao_pct": -0.84
   },
   {
    "nome": "Nasdaq",
    "grupo": "global",
-   "valor": "24.936,33",
-   "variacao_pct": -0.61
+   "valor": "24.729,82",
+   "variacao_pct": -0.83
   },
   {
    "nome": "Treasury 10a",
    "grupo": "global",
-   "valor": "5,064%",
-   "variacao_pct": 0.56
+   "valor": "5,056%",
+   "variacao_pct": -0.16
   },
   {
    "nome": "Dolar (DXY)",
    "grupo": "global",
-   "valor": "106,92",
-   "variacao_pct": 0.1
-  },
-  {
-   "nome": "Petroleo WTI",
-   "grupo": "commodity",
-   "valor": "US$ 77,28",
-   "variacao_pct": -2.09
-  },
-  {
-   "nome": "Ouro",
-   "grupo": "commodity",
-   "valor": "US$ 3.561,40",
-   "variacao_pct": -0.08
+   "valor": "106,98",
+   "variacao_pct": -0.01
   },
   {
    "nome": "Bitcoin",
    "grupo": "cripto",
-   "valor": "US$ 48.613",
-   "variacao_pct": 0.13
+   "valor": "US$ 50.861",
+   "variacao_pct": 4.62
   },
   {
    "nome": "Ethereum",
    "grupo": "cripto",
-   "valor": "US$ 1.573,94",
-   "variacao_pct": 1.15
+   "valor": "US$ 1.633,15",
+   "variacao_pct": 3.75
   },
   {
    "nome": "Selic (meta)",
@@ -125,19 +113,19 @@
   }
  ],
  "secoes": {
-  "brasil": 421,
-  "global": 340,
-  "mundo": 296,
-  "tech": 394
+  "brasil": 424,
+  "global": 342,
+  "mundo": 298,
+  "tech": 397
  },
  "fontes": [
   {
    "nome": "G1 Economia",
-   "citacoes": 241
+   "citacoes": 244
   },
   {
    "nome": "Financial Times",
-   "citacoes": 218
+   "citacoes": 220
   },
   {
    "nome": "TechCrunch",
@@ -145,10 +133,14 @@
   },
   {
    "nome": "CNBC World",
-   "citacoes": 154
+   "citacoes": 155
   },
   {
    "nome": "BBC World",
+   "citacoes": 141
+  },
+  {
+   "nome": "CNBC",
    "citacoes": 140
   },
   {
@@ -156,12 +148,8 @@
    "citacoes": 137
   },
   {
-   "nome": "CNBC",
-   "citacoes": 137
-  },
-  {
    "nome": "The Verge",
-   "citacoes": 135
+   "citacoes": 137
   },
   {
    "nome": "CNBC Top News",
@@ -169,15 +157,15 @@
   },
   {
    "nome": "WSJ Markets",
-   "citacoes": 100
+   "citacoes": 102
   },
   {
    "nome": "Brazil Journal",
-   "citacoes": 86
+   "citacoes": 87
   },
   {
    "nome": "NeoFeed",
-   "citacoes": 84
+   "citacoes": 86
   },
   {
    "nome": "G1",
@@ -185,7 +173,7 @@
   },
   {
    "nome": "MarketWatch",
-   "citacoes": 43
+   "citacoes": 44
   }
  ],
  "newsletters": [
@@ -195,7 +183,7 @@
   },
   {
    "nome": "Apollo Global Management",
-   "edicoes": 52
+   "edicoes": 53
   },
   {
    "nome": "Apollo",
@@ -234,6 +222,20 @@
   {
    "nome": "IPCA (mensal)",
    "secao": "brasil",
+   "tipo": "mercado",
+   "falhas": 1,
+   "dias": 30
+  },
+  {
+   "nome": "Ouro",
+   "secao": "commodity",
+   "tipo": "mercado",
+   "falhas": 1,
+   "dias": 30
+  },
+  {
+   "nome": "Petroleo WTI",
+   "secao": "commodity",
    "tipo": "mercado",
    "falhas": 1,
    "dias": 30
@@ -361,20 +363,6 @@
    "nome": "NeoFeed",
    "secao": "brasil",
    "tipo": "feed",
-   "falhas": 0,
-   "dias": 30
-  },
-  {
-   "nome": "Ouro",
-   "secao": "commodity",
-   "tipo": "mercado",
-   "falhas": 0,
-   "dias": 30
-  },
-  {
-   "nome": "Petroleo WTI",
-   "secao": "commodity",
-   "tipo": "mercado",
    "falhas": 0,
    "dias": 30
   },
@@ -2080,6 +2068,19 @@
    "newsletters": 2,
    "destinatarios": 23,
    "curado_por": "gemini"
+  },
+  {
+   "data": "2026-12-31",
+   "itens": 10,
+   "secoes": {
+    "brasil": 3,
+    "global": 2,
+    "mundo": 2,
+    "tech": 3
+   },
+   "newsletters": 1,
+   "destinatarios": 23,
+   "curado_por": "gemini"
   }
  ],
  "edicoes": [
@@ -2844,6 +2845,12 @@
    "assunto": "Daily Brief - 30/12 - Troca no BB e tensões com Cuba",
    "itens": 11,
    "arquivo": "edicoes/2026-12-30.html"
+  },
+  {
+   "data": "2026-12-31",
+   "assunto": "Daily Brief - 31/12 - Acordo do GPA, tensão geopolítica e juros altos",
+   "itens": 10,
+   "arquivo": "edicoes/2026-12-31.html"
   }
  ]
 }
